@@ -82,7 +82,7 @@ export default function DateShowcase() {
                                     {/* Bowl Image */}
                                     <motion.div
                                         animate={{
-                                            scale: isActive ? 1.1 : 0.82,
+                                            scale: isActive ? 1 : 0.7,
                                             y: isActive ? -8 : 0,
                                         }}
                                         transition={{

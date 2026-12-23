@@ -115,7 +115,7 @@ export default function Footer() {
                     </p>
 
                     <Link
-                        href="/contact"
+                        href="/contact-us"
                         className="group mt-7 inline-flex items-center gap-5 rounded-full bg-[#A4863B] px-7 py-3.5 text-xs font-bold text-white shadow-lg transition-all duration-300 hover:-translate-y-1 hover:bg-[#193D30]"
                     >
                         Get in Touch

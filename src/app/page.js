@@ -2,6 +2,7 @@ import AboutSection from '@/components/home/AboutSection'
 import AvailableOn from '@/components/home/AvailableOn'
 import BuiltForBusiness from '@/components/home/BuiltForBusiness'
 import DateCategories from '@/components/home/DateCategories'
+import DateShowcase from '@/components/home/DateShowcase'
 import FAQSection from '@/components/home/FAQSection'
 import HeroSection from '@/components/home/HeroSection'
 import HowWeWork from '@/components/home/HowWeWork'
@@ -20,6 +21,7 @@ export default function page() {
       <DateCategories />
       <AboutSection />
       <ProductSlider />
+      <DateShowcase />
       <WhyUs />
       <AvailableOn />
       <HowWeWork />

@@ -1,7 +1,7 @@
 
 "use client";
 
-import { useState } from "react";
+import { useEffect, useState } from "react";
 import Image from "next/image";
 import Link from "next/link";
 import {
@@ -9,107 +9,110 @@ import {
     X,
     ChevronDown,
     ArrowUpRight,
-    Headset,
-    Mail,
 } from "lucide-react";
 
 const navLinks = [
     { name: "Home", href: "/" },
-    {
-        name: "About Us",
-        href: "/about-us",
-    },
+    { name: "About Us", href: "/about-us" },
     {
         name: "Our Products",
         href: "/our-products",
         dropdown: [
-            { name: "Dates", href: "/dates" },
+            { name: "All Products", href: "/all-products" },
+            { name: "Ajwa Dates", href: "/ajwa-dates" },
+            { name: "Medjoul Dates", href: "/medjoul-dates" },
+            { name: "Kimia Dates", href: "/kimia-dates" },
+            { name: "Sukkari Dates", href: "/sukkari-dates" },
         ],
     },
-    { name: "Private Label", href: "/private-label" },
-    { name: "Certifications", href: "/certifications" },
+    // { name: "Private Label", href: "/private-label" },
+    { name: "Our Articles", href: "/our-articles" },
     { name: "Contact Us", href: "/contact-us" },
 ];
 
 export default function Navbar() {
     const [mobileOpen, setMobileOpen] = useState(false);
     const [activeDropdown, setActiveDropdown] = useState(null);
+    const [scrolled, setScrolled] = useState(false);
+
+    useEffect(() => {
+        const handleScroll = () => {
+            setScrolled(window.scrollY > 40);
+        };
+
+        handleScroll();
+        window.addEventListener("scroll", handleScroll, { passive: true });
+
+        return () => window.removeEventListener("scroll", handleScroll);
+    }, []);
 
     return (
-        <header className="sticky top-0 z-50 w-full bg-white shadow-sm">
+        <header
+            className={`fixed left-0 top-0 z-50 w-full transition-all duration-500 ${scrolled
+                ? "border-b border-[#E9E0CD] bg-[#FAF9F5]/95 shadow-md backdrop-blur-xl"
+                : "border-b border-white/15 bg-[#193D30]/10 backdrop-blur-sm"
+                }`}
+        >
+            <nav className="mx-auto max-w-[1450px] px-5 sm:px-8 lg:px-12">
 
-            {/* Top Bar */}
-            <div className="hidden md:block bg-[#A98A32] text-white">
-                <div className="max-w-7xl mx-auto px-6 py-2 flex justify-between items-center text-xs">
+                <div className="flex h-[70px] items-center justify-between lg:h-[82px]">
 
-                    <p className="tracking-wide">
-                        Premium Natural Wellness Products | B2B & Wholesale Solutions
-                    </p>
-
-                    <div className="flex items-center gap-6">
-                        <a href="mailto:info@vedicessentials.com"
-                            className="flex items-center gap-2 hover:text-[#F8EBC5]">
-                            <Mail size={14} />
-                            Business Enquiries
-                        </a>
-
-                        <span className="flex items-center gap-2">
-                            <Headset size={14} />
-                            Wholesale Support
-                        </span>
-                    </div>
-                </div>
-            </div>
-
-            {/* Main Navbar */}
-            <nav className="max-w-7xl mx-auto px-5 lg:px-6">
-                <div className="h-20 lg:h-24 flex items-center justify-between">
-
-                    {/* Logo */}
-                    <Link href="/" className="shrink-0">
+                    {/* LOGO */}
+                    <Link
+                        href="/"
+                        onClick={() => setMobileOpen(false)}
+                        className="shrink-0"
+                    >
                         <Image
-                            src="/vedic-logo-file.png"
+                            src="/logo-2.webp"
                             alt="Vedic Essentials"
-                            width={280}
+                            width={250}
                             height={100}
                             priority
-                            className="w-[190px] sm:w-[220px] lg:w-[250px] h-auto object-contain"
+                            className={`h-auto w-[155px] object-contain transition-all duration-300 sm:w-[180px] lg:w-[200px] ${scrolled ? "" : "brightness-0 invert"
+                                }`}
                         />
                     </Link>
 
-                    {/* Desktop Navigation */}
-                    <div className="hidden lg:flex items-center gap-7 xl:gap-9">
+                    {/* DESKTOP NAVIGATION */}
+                    <div className="hidden items-center gap-1 rounded-full border border-white/15 bg-white/10 p-1 backdrop-blur-lg lg:flex">
 
                         {navLinks.map((link) => (
-                            <div key={link.name} className="relative group">
+                            <div key={link.name} className="group relative">
 
                                 <Link
                                     href={link.href}
-                                    className="flex items-center gap-1 text-[14px] font-medium text-[#353535] hover:text-[#A98A32] transition-colors py-8"
+                                    className={`flex items-center gap-1 rounded-full px-4 py-2.5 text-[14px] font-medium transition-all duration-300 ${scrolled
+                                        ? "text-[#193D30] hover:bg-[#193D30] hover:text-[#FAF0DF]"
+                                        : "text-white hover:bg-white hover:text-[#193D30]"
+                                        }`}
                                 >
                                     {link.name}
 
                                     {link.dropdown && (
                                         <ChevronDown
-                                            size={15}
+                                            size={13}
                                             className="transition-transform duration-300 group-hover:rotate-180"
                                         />
                                     )}
                                 </Link>
 
-                                {/* Dropdown */}
+                                {/* DROPDOWN */}
                                 {link.dropdown && (
-                                    <div className="absolute top-15 left-0 w-60 bg-white border border-[#eee5ce] rounded-xl shadow-xl p-2 opacity-0 invisible translate-y-3 group-hover:opacity-100 group-hover:visible group-hover:translate-y-0 transition-all duration-300">
+                                    <div className="invisible absolute left-0 top-7.5 w-56 translate-y-3 pt-3 opacity-0 transition-all duration-300 group-hover:visible group-hover:translate-y-0 group-hover:opacity-100">
 
-                                        {link.dropdown.map((item) => (
-                                            <Link
-                                                key={item.name}
-                                                href={item.href}
-                                                className="block px-4 py-3 text-sm text-gray-600 rounded-lg hover:bg-[#faf7ef] hover:text-[#A98A32] transition-colors"
-                                            >
-                                                {item.name}
-                                            </Link>
-                                        ))}
+                                        <div className="border border-[#E9E0CD] bg-[#FAF9F5] shadow-xl">
+                                            {link.dropdown.map((item) => (
+                                                <Link
+                                                    key={item.name}
+                                                    href={item.href}
+                                                    className="flex items-center justify-between px-4 py-3 text-xs text-[#193D30] transition hover:bg-[#F1EAD9] hover:text-[#A4863B]"
+                                                >
+                                                    {item.name}
+                                                    <ArrowUpRight size={13} />
+                                                </Link>
+                                            ))}
+                                        </div>
 
                                     </div>
                                 )}
@@ -119,45 +122,53 @@ export default function Navbar() {
 
                     </div>
 
-                    {/* CTA */}
-                    <div className="hidden lg:block">
-                        <Link
-                            href="/bulk-enquiry"
-                            className="flex items-center gap-2 bg-[#A98A32] hover:bg-[#8E7227] text-white px-5 py-3 rounded-md text-sm font-semibold transition-all duration-300"
-                        >
-                            Request Bulk Quote
-                            <ArrowUpRight size={17} />
-                        </Link>
-                    </div>
+                    {/* DESKTOP CTA */}
+                    <Link
+                        href="/bulk-enquiry"
+                        className={`hidden items-center gap-2 rounded-full px-5 py-3 text-[12px] font-semibold uppercase tracking-wider transition-all duration-300 lg:flex ${scrolled
+                            ? "bg-[#193D30] text-[#FAF0DF] hover:bg-[#A4863B]"
+                            : "bg-[#D9BC72] text-[#193D30] hover:bg-[#FAF0DF]"
+                            }`}
+                    >
+                        Request Bulk Quote
+                        <ArrowUpRight size={15} />
+                    </Link>
 
-                    {/* Mobile Toggle */}
+                    {/* MOBILE TOGGLE */}
                     <button
                         onClick={() => setMobileOpen(!mobileOpen)}
-                        className="lg:hidden p-2 text-[#A98A32]"
-                        aria-label="Toggle navigation"
+                        className={`flex h-10 w-10 items-center justify-center rounded-full transition lg:hidden ${scrolled
+                            ? "text-[#193D30]"
+                            : "text-white"
+                            }`}
+                        aria-label={mobileOpen ? "Close menu" : "Open menu"}
                     >
-                        {mobileOpen ? <X size={28} /> : <Menu size={28} />}
+                        {mobileOpen ? <X size={25} /> : <Menu size={25} />}
                     </button>
 
                 </div>
 
-                {/* Mobile Navigation */}
+                {/* MOBILE MENU */}
                 <div
-                    className={`lg:hidden overflow-hidden transition-all duration-300 ${mobileOpen
-                        ? "max-h-[600px] opacity-100 pb-5"
+                    className={`overflow-hidden transition-all duration-500 lg:hidden ${mobileOpen
+                        ? "max-h-[650px] opacity-100"
                         : "max-h-0 opacity-0"
                         }`}
                 >
-                    <div className="border-t border-[#eee5ce] pt-3">
+                    <div className="mb-4 border border-[#E9E0CD] bg-[#FAF9F5] p-4 shadow-xl">
 
                         {navLinks.map((link) => (
-                            <div key={link.name}>
+                            <div key={link.name} className="border-b border-[#E9E0CD]">
 
                                 <div className="flex items-center justify-between">
                                     <Link
                                         href={link.href}
-                                        onClick={() => !link.dropdown && setMobileOpen(false)}
-                                        className="block py-3 text-sm font-medium text-gray-700 hover:text-[#A98A32]"
+                                        onClick={() => {
+                                            if (!link.dropdown) {
+                                                setMobileOpen(false);
+                                            }
+                                        }}
+                                        className="py-3 text-sm font-medium text-[#193D30]"
                                     >
                                         {link.name}
                                     </Link>
@@ -171,11 +182,11 @@ export default function Navbar() {
                                                         : link.name
                                                 )
                                             }
-                                            className="p-2 text-[#A98A32]"
+                                            className="p-2 text-[#A4863B]"
                                             aria-label={`Toggle ${link.name}`}
                                         >
                                             <ChevronDown
-                                                size={18}
+                                                size={17}
                                                 className={`transition-transform ${activeDropdown === link.name
                                                     ? "rotate-180"
                                                     : ""
@@ -186,13 +197,13 @@ export default function Navbar() {
                                 </div>
 
                                 {link.dropdown && activeDropdown === link.name && (
-                                    <div className="pl-5 border-l-2 border-[#A98A32] mb-2">
+                                    <div className="mb-3 ml-3 border-l border-[#D9BC72] pl-4">
                                         {link.dropdown.map((item) => (
                                             <Link
                                                 key={item.name}
                                                 href={item.href}
                                                 onClick={() => setMobileOpen(false)}
-                                                className="block py-2 text-sm text-gray-500 hover:text-[#A98A32]"
+                                                className="block py-2 text-xs text-[#77776B] hover:text-[#A4863B]"
                                             >
                                                 {item.name}
                                             </Link>
@@ -206,10 +217,10 @@ export default function Navbar() {
                         <Link
                             href="/bulk-enquiry"
                             onClick={() => setMobileOpen(false)}
-                            className="mt-4 flex items-center justify-center gap-2 bg-[#A98A32] text-white py-3 rounded-md font-semibold text-sm"
+                            className="mt-4 flex items-center justify-center gap-2 bg-[#193D30] px-5 py-3.5 text-xs font-semibold text-[#FAF0DF]"
                         >
                             Request Bulk Quote
-                            <ArrowUpRight size={17} />
+                            <ArrowUpRight size={16} />
                         </Link>
 
                     </div>

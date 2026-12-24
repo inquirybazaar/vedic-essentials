@@ -84,8 +84,8 @@ function Detail({ product, products }) {
         <main className="overflow-hidden bg-[#FFFFFF] text-[#102D23]">
             {/* Hero: text left, large bowl right */}
             <section className="relative bg-[#193D30] pb-5 pt-5 text-[#FAF0DF]">
-                <Decor src="leaf-top-left" className="-left-4 top-2 w-16 md:w-40" />
-                <Decor src="leaf-top-left" className="-right-4 top-4 w-24 md:w-44 rotate-180" />
+                <Decor src="leaf-top-left" className="-left-4 top-22 w-16 md:w-40" />
+                <Decor src="leaf-top-left" className="-right-4 top-28 w-24 md:w-44 rotate-180" />
                 <Decor src="leaf-top-left" className="-bottom-12 left-0 w-16 md:w-28" />
                 <div className={`${wrap} grid items-center gap-6 md:grid-cols-[2fr_3fr]`}>
                     <div>

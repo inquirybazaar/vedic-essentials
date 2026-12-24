@@ -92,7 +92,7 @@ function LeafImage({ src, className = "" }) {
 export default function AboutPage() {
     return (
         <main className="overflow-hidden bg-[#FAF9F5] text-[#193D30]">
-            <section className="relative flex min-h-[350px] items-center justify-center overflow-hidden bg-[#193D30] sm:min-h-[400px]">
+            <section className="relative flex min-h-[350px] items-center justify-center overflow-hidden bg-[#193D30] sm:min-h-[450px]">
 
                 {/* Background image */}
                 <Image
@@ -107,7 +107,7 @@ export default function AboutPage() {
                 {/* Dark green overlay */}
                 <div className="absolute inset-0 bg-gradient-to-b from-[#102D23]/35 via-[#193D30]/45 to-[#102D23]/60" />
 
-                <div className="relative z-10 mx-auto max-w-4xl px-5 py-20 text-center">
+                <div className="relative z-10 mx-auto max-w-4xl px-5 pt-20 text-center">
 
                     <span className="inline-flex items-center gap-3 text-[9px] font-semibold uppercase tracking-[0.35em] text-[#D9BC72] sm:text-[10px]">
                         <span className="h-px w-7 bg-[#D9BC72]" />
@@ -624,10 +624,6 @@ export default function AboutPage() {
                 </div>
             </section>
 
-
-            {/* =====================================
-    OUR MISSION, VISION, TEAM & JOURNEY
-===================================== */}
             <section className="relative overflow-hidden bg-white border-t border-[#193D30] px-5 py-8 sm:px-8 lg:px-14 lg:py-10">
 
                 <div className="mx-auto max-w-[1250px]">
@@ -798,7 +794,6 @@ export default function AboutPage() {
                     </div>
                 </div>
             </section>
-
         </main>
     );
 }

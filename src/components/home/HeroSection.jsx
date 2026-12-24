@@ -153,10 +153,10 @@ export default function HeroSection() {
     return (
         <section
             ref={heroRef}
-            className="relative isolate flex min-h-[82svh] w-full flex-col overflow-hidden text-white"
+            className="relative isolate flex min-h-[95svh] w-full flex-col overflow-hidden text-white"
         >
             {/* Hero Content */}
-            <div className="mx-auto grid w-full max-w-[1600px] flex-1 grid-cols-1 items-center gap-2 px-6 pb-8 pt-8 md:px-12 lg:grid-cols-[1fr_1.05fr] lg:px-20 lg:pb-8 lg:pt-0">
+            <div className="mx-auto grid w-full max-w-[1600px] flex-1 grid-cols-1 items-center gap-2 px-6 pt-8 md:px-12 lg:grid-cols-[1fr_1.05fr] lg:px-20 lg:pt-15">
                 {/* Left content */}
                 <div className="relative z-10 mx-auto w-full max-w-[800px] text-center lg:mx-0 lg:text-left">
                     <AnimatePresence mode="wait">
@@ -244,35 +244,6 @@ export default function HeroSection() {
                     </div>
                 </div>
             </div>
-
-            {/* Bottom navigation */}
-            {/* <div className="relative z-20 flex flex-col items-center justify-between gap-6 px-6 pb-7 md:flex-row md:px-12 lg:px-20">
-                <div className="flex w-full items-center justify-between gap-3 md:w-auto md:gap-7">
-                    {products.map((item, index) => (
-                        <button
-                            key={item.name}
-                            onClick={() => handleSelect(index)}
-                            className={`group w-[23%] cursor-pointer text-left md:w-[115px] ${active === index ? "text-white" : "text-white/50"
-                                }`}
-                        >
-                            <span className="text-[10px] font-bold">
-                                0{index + 1}
-                            </span>
-
-                            <div className="my-2 h-px w-full overflow-hidden bg-white/30">
-                                <div
-                                    className={`h-full bg-white transition-all duration-300 ${active === index ? "w-full" : "w-0"
-                                        }`}
-                                />
-                            </div>
-
-                            <span className="block truncate text-[8px] md:text-[10px]">
-                                {item.name}
-                            </span>
-                        </button>
-                    ))}
-                </div>
-            </div> */}
         </section>
     );
 }

@@ -13,6 +13,7 @@ const formatPrice = (price) =>
         currency: "INR",
         maximumFractionDigits: 0,
     }).format(price);
+const serif = "font-serif";
 
 export default function AllProducts({ initialCategory = "All Products" }) {
     const [activeCategory, setActiveCategory] = useState(initialCategory);
@@ -47,31 +48,36 @@ export default function AllProducts({ initialCategory = "All Products" }) {
 
     return (
         <main className="min-h-screen bg-[#FAF9F5]">
+            <section className="relative flex min-h-[350px] items-center justify-center overflow-hidden bg-[#193D30] sm:min-h-[450px]">
 
-            {/* Top Banner */}
-            <section
-                className="relative overflow-hidden bg-[#193D30] bg-cover bg-center bg-no-repeat px-5 py-20 text-center sm:py-24 lg:py-28"
-                style={{ backgroundImage: "url('/1.webp')" }}
-            >
-                <div className="absolute inset-0 bg-[#193D30]/50" />
+                {/* Background image */}
+                <Image
+                    src="/1.webp"
+                    alt="Golden Tree Premium dates and date palm plantation"
+                    fill
+                    priority
+                    sizes="100vw"
+                    className="object-cover"
+                />
 
-                <div className="absolute -left-20 -top-28 h-72 w-72 rounded-full border border-[#D9BC72]/40" />
-                <div className="absolute -bottom-36 -right-20 h-80 w-80 rounded-full border border-[#D9BC72]/40" />
+                {/* Dark green overlay */}
+                <div className="absolute inset-0 bg-gradient-to-b from-[#102D23]/35 via-[#193D30]/45 to-[#102D23]/60" />
 
-                <div className="relative z-10 mx-auto max-w-3xl">
-                    <span className="mb-5 inline-flex items-center gap-3 text-xs font-medium uppercase tracking-[0.3em] text-[#D9BC72]">
-                        <span className="h-px w-8 bg-[#D9BC72]" />
+                <div className="relative z-10 mx-auto max-w-4xl px-5 pt-20 text-center">
+
+                    <span className="inline-flex items-center gap-3 text-[9px] font-semibold uppercase tracking-[0.35em] text-[#D9BC72] sm:text-[10px]">
+                        <span className="h-px w-7 bg-[#D9BC72]" />
                         Discover Our Collection
-                        <span className="h-px w-8 bg-[#D9BC72]" />
+                        <span className="h-px w-7 bg-[#D9BC72]" />
                     </span>
 
-                    <h1 className="font-serif text-4xl font-semibold text-[#FAF0DF] sm:text-5xl lg:text-6xl">
+                    <h1 className={`${serif} mt-5 text-5xl font-semibold text-[#FAF0DF] sm:text-6xl lg:text-7xl`}>
                         {activeCategory === "All Products"
                             ? "All Products"
                             : activeCategory}
                     </h1>
 
-                    <p className="mx-auto mt-5 max-w-xl text-sm leading-7 text-white/90 sm:text-base">
+                    <p className="mx-auto mt-5 max-w-3xl text-xs leading-7 text-white/80 sm:text-base">
                         Explore our carefully selected collection of premium
                         dates, bringing natural goodness and exceptional taste
                         to every occasion.
@@ -84,7 +90,7 @@ export default function AllProducts({ initialCategory = "All Products" }) {
                 <div className="grid grid-cols-1 gap-10 lg:grid-cols-[245px_1fr] lg:gap-12">
 
                     {/* Sticky Sidebar */}
-                    <aside className="h-fit lg:sticky lg:top-30">
+                    <aside className="h-fit lg:sticky lg:top-22">
                         <div className="rounded-sm border border-[#E8E2D5] bg-white p-6">
 
                             <div className="mb-6 flex items-center justify-between">
@@ -101,8 +107,8 @@ export default function AllProducts({ initialCategory = "All Products" }) {
                                 <Link
                                     href="/all-products"
                                     className={`flex w-full items-center justify-between border-b border-[#F0EDE6] py-3 text-left text-sm transition ${activeCategory === "All Products"
-                                            ? "font-semibold text-[#193D30]"
-                                            : "text-gray-500 hover:text-[#193D30]"
+                                        ? "font-semibold text-[#193D30]"
+                                        : "text-gray-500 hover:text-[#193D30]"
                                         }`}
                                 >
                                     <span>All Products</span>
@@ -116,8 +122,8 @@ export default function AllProducts({ initialCategory = "All Products" }) {
                                         key={category.slug}
                                         href={`/${category.slug}`}
                                         className={`flex w-full items-center justify-between border-b border-[#F0EDE6] py-3 text-left text-sm transition ${activeCategory === category.name
-                                                ? "font-semibold text-[#193D30]"
-                                                : "text-gray-500 hover:text-[#193D30]"
+                                            ? "font-semibold text-[#193D30]"
+                                            : "text-gray-500 hover:text-[#193D30]"
                                             }`}
                                     >
                                         <span>{category.name}</span>

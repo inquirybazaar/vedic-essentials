@@ -1,8 +1,8 @@
 import React from 'react'
-import About from './About'
+import AboutPage from './About'
 
 export default function paage() {
     return (
-        <About />
+        <AboutPage />
     )
 }

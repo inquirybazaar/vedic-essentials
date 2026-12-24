@@ -40,3 +40,21 @@ html.lenis body {
 .lenis.lenis-stopped {
   overflow: hidden;
 }
+
+ .industry-pagination .swiper-pagination-bullet {
+        width: 6px;
+        height: 6px;
+        opacity: 1;
+        background: #D9BC72;
+        transition: all 0.3s ease;
+    }
+
+    .industry-pagination .swiper-pagination-bullet-active {
+        width: 22px;
+        border-radius: 10px;
+        background: #193D30;
+    }
+
+    .industry-swiper .swiper-slide {
+        height: auto;
+    }

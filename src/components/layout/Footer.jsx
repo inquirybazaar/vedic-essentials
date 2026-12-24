@@ -15,6 +15,7 @@ import {
     FaLinkedin,
     FaYoutube,
 } from "react-icons/fa";
+import { usePathname } from "next/navigation";
 
 const footerLinks = [
     {
@@ -80,6 +81,11 @@ const socials = [
 ];
 
 export default function Footer() {
+    const pathname = usePathname();
+
+    if (pathname.startsWith("/admin")) {
+        return null; // Don't render the navbar on admin or dashboard pages
+    }
     return (
         <footer
             className="relative w-full overflow-hidden bg-[#063B2B] bg-cover bg-top bg-no-repeat"

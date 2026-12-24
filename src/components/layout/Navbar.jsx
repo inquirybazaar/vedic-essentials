@@ -10,6 +10,7 @@ import {
     ChevronDown,
     ArrowUpRight,
 } from "lucide-react";
+import { usePathname } from "next/navigation";
 
 const navLinks = [
     { name: "Home", href: "/" },
@@ -34,7 +35,11 @@ export default function Navbar() {
     const [mobileOpen, setMobileOpen] = useState(false);
     const [activeDropdown, setActiveDropdown] = useState(null);
     const [scrolled, setScrolled] = useState(false);
+const pathname = usePathname();
 
+ if (pathname.startsWith("/admin")) {
+    return null; // Don't render the navbar on admin or dashboard pages
+  }
     useEffect(() => {
         const handleScroll = () => {
             setScrolled(window.scrollY > 40);

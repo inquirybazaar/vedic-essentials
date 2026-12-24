@@ -10,6 +10,7 @@ import ProductShowcase from '@/components/home/ProductShowcase'
 import ProductSlider from '@/components/home/ProductSlider'
 import Testimonials from '@/components/home/Testimonials'
 import VideoReels from '@/components/home/VideoReels'
+import ScrollVideoSection from '@/components/home/VideoSection'
 import WhoWeServe from '@/components/home/WhoWeServe'
 import WhyUs from '@/components/home/WhyUs'
 import React from 'react'
@@ -24,6 +25,7 @@ export default function page() {
       <DateShowcase />
       <WhyUs />
       <AvailableOn />
+      <ScrollVideoSection />
       <HowWeWork />
       <ProductShowcase />
       <WhoWeServe />

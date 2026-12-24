@@ -106,7 +106,7 @@ export default function AllProducts({ initialCategory = "All Products" }) {
 
                             <div className="space-y-1">
                                 <Link
-                                    href="/our-productss"
+                                    href="/our-products"
                                     className={`flex w-full items-center justify-between border-b border-[#F0EDE6] py-3 text-left text-sm transition ${activeCategory === "All Products"
                                         ? "font-semibold text-[#193D30]"
                                         : "text-gray-500 hover:text-[#193D30]"

@@ -135,7 +135,7 @@ export default function AboutPage() {
                         </div>
 
                         <Link
-                            href="/our-productss"
+                            href="/our-products"
                             className="mt-7 inline-flex items-center gap-2 bg-[#193D30] px-5 py-3 text-[9px] font-semibold uppercase tracking-widest text-[#FAF0DF] transition hover:bg-[#A4863B]"
                         >
                             Explore Products
@@ -249,7 +249,7 @@ export default function AboutPage() {
                         </div>
 
                         <Link
-                            href="/our-productss"
+                            href="/our-products"
                             className="mt-7 inline-flex items-center gap-2 bg-[#193D30] px-5 py-3 text-[9px] font-semibold uppercase tracking-widest text-[#FAF0DF] transition hover:bg-[#A4863B]"
                         >
                             Explore Products
@@ -732,7 +732,7 @@ export default function AboutPage() {
                                 </p>
 
                                 <Link
-                                    href="/our-productss"
+                                    href="/our-products"
                                     className="mt-6 inline-flex items-center gap-2 border-b border-[#D9BC72] pb-2 text-[9px] font-semibold uppercase tracking-widest text-[#D9BC72] transition hover:text-white"
                                 >
                                     Explore Our Collection

@@ -18,7 +18,7 @@ const navLinks = [
         name: "Our Products",
         href: "/our-products",
         dropdown: [
-            { name: "All Products", href: "/our-productss" },
+            { name: "All Products", href: "/our-products" },
             { name: "Ajwa Dates", href: "/ajwa-dates" },
             { name: "Medjoul Dates", href: "/medjoul-dates" },
             { name: "Kimia Dates", href: "/kimia-dates" },

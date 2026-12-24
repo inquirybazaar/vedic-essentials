@@ -4,7 +4,7 @@ import { useState } from "react";
 import Image from "next/image";
 import Link from "next/link";
 import { Cormorant_Garamond } from "next/font/google";
-import { Award, Leaf, Minus, Package, Phone, Plus, Send, MessageCircle, Sprout } from "lucide-react";
+import { Award, Leaf, Minus, Package, Phone, Plus, Send, MessageCircle, Sprout, ArrowUpRight } from "lucide-react";
 
 const serif = Cormorant_Garamond({ subsets: ["latin"], weight: ["500", "600", "700"] });
 const PHONE = "918750501570";
@@ -16,7 +16,8 @@ const small = "text-xs leading-relaxed text-[#77776B]";
 const pill = "inline-flex items-center justify-center gap-4 rounded-full bg-[#D9BC72] px-5 py-2.5 text-sm font-semibold text-[#102D23] transition hover:-translate-y-0.5 focus-visible:outline focus-visible:outline-2 focus-visible:outline-[#102D23]";
 
 function Decor({ src, className }) {
-    return <Image src={`/${src}.webp`} alt="" aria-hidden width={400} height={400}
+
+    return <img src={`/${src}.webp`} alt="" aria-hidden width={400} height={400}
         className={`pointer-events-none absolute z-10 h-auto object-contain ${className}`} />;
 }
 
@@ -36,6 +37,27 @@ export default function ProductPage({ product, products = [] }) {
     return <Detail key={product.id} product={product} products={products} />;
 }
 
+const features = [
+    {
+        icon: Leaf,
+        title: "Natural Goodness",
+        description:
+            "Enjoy the naturally rich taste, soft texture and wholesome goodness of carefully selected dates.",
+    },
+    {
+        icon: Award,
+        title: "Premium Quality",
+        description:
+            "Each selection is made with attention to quality, appearance and the distinctive character of every variety.",
+    },
+    {
+        icon: Package,
+        title: "Careful Packaging",
+        description:
+            "Thoughtfully packed to help maintain freshness and deliver a premium experience.",
+    },
+];
+
 function Detail({ product, products }) {
     const [packId, setPackId] = useState(product.packs[0].id);
     const [qty, setQty] = useState(1);
@@ -53,8 +75,8 @@ function Detail({ product, products }) {
     const message = `Hello, I want to enquire about ${product.name}.\nPack: ${pack.weight}\nQuantity: ${qty}\nTotal: ${money(total)}`;
 
     const photo = (cls, sizes = "50vw", priority = false) => (
-        <div className={`relative ${cls}`}>
-            <Image src={product.image} alt={product.name} fill sizes={sizes} priority={priority} className="object-contain drop-shadow-xl" />
+        <div className={`relative flex justify-center items-center ${cls}`}>
+            <img src={product.image} alt={product.name} fill sizes={sizes} priority={priority} className="object-contain drop-shadow-xl" />
         </div>
     );
 
@@ -63,7 +85,7 @@ function Detail({ product, products }) {
             {/* Hero: text left, large bowl right */}
             <section className="relative bg-[#193D30] pb-5 pt-5 text-[#FAF0DF]">
                 <Decor src="leaf-top-left" className="-left-4 top-2 w-16 md:w-40" />
-                <Decor src="leaf-top-left" className="right-0 top-0 w-24 md:w-44" />
+                <Decor src="leaf-top-left" className="-right-4 top-4 w-24 md:w-44 rotate-180" />
                 <Decor src="leaf-top-left" className="-bottom-12 left-0 w-16 md:w-28" />
                 <div className={`${wrap} grid items-center gap-6 md:grid-cols-[2fr_3fr]`}>
                     <div>
@@ -81,7 +103,7 @@ function Detail({ product, products }) {
                         </p>
                         <Link href={contact} className={`${pill} mt-10`}><Send size={18} />Inquiry Now</Link>
                     </div>
-                    {photo("aspect-[6/5]", "(min-width:768px) 60vw, 100vw", true)}
+                    {photo("aspect-[4/4]", "(min-width:768px) 60vw, 100vw", true)}
                 </div>
             </section>
 
@@ -91,7 +113,7 @@ function Detail({ product, products }) {
                 <div className={`${wrap} grid gap-8 md:grid-cols-2`}>
                     <div>
                         <h2 className={`${title} text-2xl`}>Choose Your Pack</h2>
-                        <div className="mt-3 rounded-xl bg-[#FFFFFF] p-4">
+                        <div className="rounded-xl bg-[#FFFFFF] p-4">
                             <div className="grid grid-cols-2 gap-3" role="group" aria-label="Pack size">
                                 {product.packs.map((p) => (
                                     <button key={p.id} type="button" aria-pressed={p.id === pack.id} onClick={() => { setPackId(p.id); setQty(1); }}
@@ -114,11 +136,11 @@ function Detail({ product, products }) {
                     <div className="flex items-center gap-5">
                         {photo("h-32 w-32 shrink-0", "112px")}
                         <div>
-                            <h2 className={`${title} text-2xl`}>Order Directly</h2>
+                            <h2 className={`${serif.className} font-bold text-3xl`}>Order Directly</h2>
                             <p className={`${small} mt-1`}>Message or call us with your chosen pack and quantity.</p>
-                            <div className="mt-3 flex flex-wrap gap-2">
-                                <a href={`https://wa.me/${PHONE}?text=${encodeURIComponent(message)}`} target="_blank" rel="noopener noreferrer" className={pill}><MessageCircle size={14} />WhatsApp</a>
-                                <a href={`tel:+${PHONE}`} className={pill}><Phone size={14} />Call Now</a>
+                            <div className="mt-4 flex flex-wrap gap-2">
+                                <a href={`https://wa.me/${PHONE}?text=${encodeURIComponent(message)}`} target="_blank" rel="noopener noreferrer" className={pill}><MessageCircle size={18} />WhatsApp</a>
+                                <a href={`tel:+${PHONE}`} className={pill}><Phone size={18} />Call Now</a>
                             </div>
                         </div>
                     </div>
@@ -133,7 +155,7 @@ function Detail({ product, products }) {
                         <li key={p.id}>
                             <Link href={href(p)} className="group block h-full rounded-xl bg-[#F5EBD6] p-4">
                                 <div className="relative aspect-[5/4]">
-                                    <Image src={p.image} alt={p.name} fill sizes="(min-width:640px) 33vw, 100vw" className="object-contain transition duration-500 group-hover:scale-105" />
+                                    <img src={p.image} alt={p.name} fill sizes="(min-width:640px) 33vw, 100vw" className="object-contain transition duration-500 group-hover:scale-105" />
                                 </div>
                                 <p className="mt-2 text-[10px] text-[#77776B]">{p.category}</p>
                                 <h3 className={`${title} text-2xl`}>{p.name}</h3>
@@ -152,61 +174,174 @@ function Detail({ product, products }) {
                 <div className="flex items-center gap-5 md:pr-8">
                     {photo("h-32 w-40 shrink-0", "112px")}
                     <div>
-                        <h2 className={`${title} text-3xl`}>Natural Goodness</h2>
-                        <p className={small}>Wholesome dates with rich taste and soft texture.</p>
+                        <span className="text-[9px] uppercase tracking-[0.2em] text-[#A4863B]">
+                            Golden Tree Selection
+                        </span>
+
+                        <h2 className={`${title} mt-2 text-3xl`}>
+                            Natural Goodness
+                        </h2>
+
+                        <p className={`${small} mt-2`}>
+                            Carefully selected dates with a naturally
+                            rich taste and satisfying texture.
+                        </p>
                     </div>
                 </div>
                 <div className="flex items-center gap-5 md:border-l md:border-dotted md:border-[#D9BC72] md:pl-8">
                     <Sprout size={80} strokeWidth={1} className="shrink-0 text-[#D9BC72]" />
                     <div>
-                        <h2 className={`${title} text-2xl`}>Quality In Every Detail</h2>
-                        <p className={small}>Care goes into selecting and packing every order.</p>
+                        <span className="text-[9px] uppercase tracking-[0.2em] text-[#A4863B]">
+                            Our Promise
+                        </span>
+
+                        <h2 className={`${title} mt-2 text-3xl`}>
+                            Quality In Every Detail
+                        </h2>
+
+                        <p className={`${small} mt-2`}>
+                            Care goes into selecting, presenting and
+                            packing every order for a premium experience.
+                        </p>
                     </div>
                 </div>
             </section>
 
             {/* Torn cream band: narrow list card + wide promo */}
-            <section className="relative mt-6 bg-[#FAF0DF]">
+            <section className="relative bg-[#FAF0DF]">
                 <Torn color="#FAF0DF" />
-                <div className={`${wrap} grid gap-4 md:grid-cols-[1fr_2.1fr] py-8`}>
-                    <div className="relative rounded-xl bg-[#F5EBD6] p-5">
-                        <Decor src="leaf-top-left" className="right-2 top-2 w-14" />
-                        <h2 className={`${title} text-2xl`}>Naturally Premium</h2>
-                        <ul className="mt-4 divide-y divide-[#D9BC72] text-sm">
-                            {[[Leaf, "Naturally sweet"], [Award, "Carefully selected"], [Package, "Neatly packed"]].map(([I, t]) => (
-                                <li key={t} className="flex items-center gap-3 py-3">
-                                    <span className="grid h-8 w-8 place-items-center rounded-full bg-[#193D30] text-[#D9BC72]"><I size={15} /></span>{t}
-                                </li>
-                            ))}
-                        </ul>
-                    </div>
-                    <div className="grid items-center rounded-xl bg-[#193D30] p-6 text-[#FAF0DF] sm:grid-cols-2">
-                        <div>
-                            <h2 className={`${title} text-4xl`}>A Taste Of Natural Goodness</h2>
-                            <p className="my-3 text-xs text-[#F5EBD6]">Enjoy {product.name} at home or as a gift.</p>
-                            <Link href={contact} className={pill}>Enquire Now</Link>
+                <section className="relative overflow-hidden bg-[#FAF0DF] py-12">
+                    <Torn color="#FAF0DF" />
+
+                    <div className={`${wrap} grid gap-4 py-4 md:grid-cols-[1fr_2.1fr]`}>
+
+                        {/* Left panel */}
+                        <div className="relative overflow-hidden bg-[#E9E8D5] p-6 sm:p-8">
+                            <Decor
+                                src="leaf-top-left"
+                                className="right-0 top-0 w-16"
+                            />
+
+                            <span className="text-[9px] uppercase tracking-[0.2em] text-[#A4863B]">
+                                Our Collection
+                            </span>
+
+                            <h2 className={`${title} mt-3 text-3xl`}>
+                                Naturally Premium
+                            </h2>
+
+                            <p className={`${small} mt-3 max-w-xs`}>
+                                Enjoy the distinctive taste of carefully selected
+                                premium dates for everyday moments and special occasions.
+                            </p>
+
+                            <ul className="mt-5 divide-y divide-[#D9BC72]/60">
+                                {[
+                                    [Leaf, "Naturally selected"],
+                                    [Award, "Premium date varieties"],
+                                    [Package, "Thoughtfully packed"],
+                                ].map(([Icon, text]) => (
+                                    <li
+                                        key={text}
+                                        className="flex items-center gap-3 py-3 text-xs"
+                                    >
+                                        <span className="grid h-7 w-7 shrink-0 place-items-center rounded-full bg-[#193D30] text-[#D9BC72]">
+                                            <Icon size={14} />
+                                        </span>
+                                        {text}
+                                    </li>
+                                ))}
+                            </ul>
                         </div>
-                        {photo("aspect-square", "(min-width:640px) 33vw, 100vw")}
+
+                        {/* Right panel */}
+                        <div className="grid items-center gap-2 overflow-hidden bg-[#193D30] p-6 text-[#FAF0DF] sm:grid-cols-2 sm:p-8">
+
+                            <div>
+                                <span className="text-[9px] uppercase tracking-[0.2em] text-[#D9BC72]">
+                                    Golden Tree Premium
+                                </span>
+
+                                <h2 className={`${title} mt-3 text-3xl sm:text-4xl`}>
+                                    A Taste Of Natural Goodness
+                                </h2>
+
+                                <p className="my-4 text-xs leading-6 text-[#F5EBD6]/80">
+                                    Discover the distinctive taste of {product.name},
+                                    thoughtfully selected for your everyday enjoyment.
+                                </p>
+
+                                <Link href={contact} className={pill}>
+                                    Enquire Now
+                                    <ArrowUpRight size={14} />
+                                </Link>
+                            </div>
+
+                            {photo(
+                                "aspect-square",
+                                "(min-width:640px) 33vw, 100vw"
+                            )}
+                        </div>
                     </div>
-                </div>
+                </section>
 
                 {/* Collection title, big image left, two columns right */}
-                <div className="relative py-8 bg-white">
-                    <h2 className={`${title} text-center text-4xl`}>The Premium Collection</h2>
-                    <Decor src="leaf-top-left" className="-bottom-8 left-0 w-24 md:w-44" />
-                    <Decor src="leaf-top-left" className="-bottom-8 right-0 w-20 md:w-36" />
-                    <div className={`${wrap} mt-4 grid items-center gap-4 md:grid-cols-2`}>
-                        {photo("aspect-video")}
-                        <div className="grid grid-cols-3 divide-x divide-[#D9BC72]">
-                            {[["Natural Goodness", "Enjoyed just as nature made them."], ["Premium Quality", "Chosen for size and texture."], ["Careful Packaging", "Packed to stay fresh."]].map(([h, t]) => (
-                                <div key={h} className="px-3">
-                                    <h3 className={`${title} text-lg`}>{h}</h3>
-                                    <p className={small}>{t}</p>
-                                </div>
-                            ))}
+                <section className="relative overflow-hidden bg-white py-12">
+                    <Decor
+                        src="leaf-top-left"
+                        className="-bottom-8 left-0 w-24 md:w-40"
+                    />
+
+                    <Decor
+                        src="leaf-top-left"
+                        className="-right-4 -top-8 w-20 rotate-180 md:w-36"
+                    />
+
+                    <div className={wrap}>
+                        <div className="mb-5 text-center">
+                            <span className="text-[9px] uppercase tracking-[0.25em] text-[#A4863B]">
+                                Discover Our Quality
+                            </span>
+
+                            <h2 className={`${title} mt-2 text-4xl`}>
+                                The Premium Collection
+                            </h2>
+                        </div>
+
+                        <div className="grid items-center gap-8 md:grid-cols-2">
+                            <div className="p-3">
+                                {photo("aspect-[5/4]", "50vw")}
+                            </div>
+
+                            <div className="divide-y divide-[#D9BC72]/50">
+                                {features.map((feature) => {
+                                    const Icon = feature.icon;
+
+                                    return (
+                                        <div
+                                            key={feature.title}
+                                            className="flex gap-4 py-5"
+                                        >
+                                            <span className="grid h-10 w-10 shrink-0 place-items-center rounded-full bg-[#193D30] text-[#D9BC72]">
+                                                <Icon size={17} />
+                                            </span>
+
+                                            <div>
+                                                <h3 className={`${title} text-xl`}>
+                                                    {feature.title}
+                                                </h3>
+
+                                                <p className={`${small} mt-1`}>
+                                                    {feature.description}
+                                                </p>
+                                            </div>
+                                        </div>
+                                    );
+                                })}
+                            </div>
                         </div>
                     </div>
-                </div>
+                </section>
             </section>
         </main>
     );

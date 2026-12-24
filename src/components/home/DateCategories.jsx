@@ -77,7 +77,7 @@ export default function DateCategories() {
             <div className="pointer-events-none absolute -right-32 top-0 h-80 w-80 rounded-full bg-[#A4863B]/[0.06] blur-3xl" />
             <div className="pointer-events-none absolute -left-32 bottom-0 h-80 w-80 rounded-full bg-[#193D30]/[0.04] blur-3xl" />
 
-            <div className="relative mx-auto max-w-[1450px] px-5 sm:px-10 lg:px-16">
+            <div className="relative mx-auto max-w-[1450px] px-4 sm:px-10 lg:px-16">
 
                 {/* Heading */}
                 <div className="flex items-end justify-between gap-5">
@@ -190,7 +190,7 @@ export default function DateCategories() {
                 </div>
 
                 {/* Mobile Navigation */}
-                <div className="mt-6 flex justify-center gap-3 sm:hidden">
+                {/* <div className="mt-6 flex justify-center gap-3 sm:hidden">
                     <button
                         onClick={prevSlide}
                         aria-label="Previous categories"
@@ -206,7 +206,7 @@ export default function DateCategories() {
                     >
                         <ChevronRight size={19} />
                     </button>
-                </div>
+                </div> */}
 
                 {/* Bottom indicator */}
                 <div className="flex items-center justify-center gap-2">

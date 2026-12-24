@@ -32,62 +32,8 @@ import { Swiper, SwiperSlide } from "swiper/react";
 import { Autoplay, Pagination } from "swiper/modules";
 import "swiper/css";
 import "swiper/css/pagination";
+import AvailableOn from "@/components/home/AvailableOn";
 const serif = "font-serif";
-
-const benefits = [
-    {
-        icon: Leaf,
-        title: "Natural Goodness",
-        description:
-            "We celebrate the naturally rich taste and goodness of carefully selected dates.",
-    },
-    {
-        icon: Award,
-        title: "Premium Selection",
-        description:
-            "Our focus is on selecting quality date varieties with distinctive taste and texture.",
-    },
-    {
-        icon: PackageCheck,
-        title: "Careful Packaging",
-        description:
-            "Every product is thoughtfully packed to help preserve its quality and freshness.",
-    },
-];
-
-const values = [
-    {
-        number: "01",
-        title: "Quality First",
-        description:
-            "We believe a premium experience begins with careful selection and attention to detail.",
-    },
-    {
-        number: "02",
-        title: "Natural Goodness",
-        description:
-            "We bring the naturally delightful taste of dates to everyday moments and special occasions.",
-    },
-    {
-        number: "03",
-        title: "Trust & Care",
-        description:
-            "From product selection to packaging, we focus on creating a dependable experience.",
-    },
-];
-
-function LeafImage({ src, className = "" }) {
-    return (
-        <Image
-            src={src}
-            alt=""
-            aria-hidden="true"
-            width={450}
-            height={450}
-            className={`pointer-events-none absolute z-20 h-auto object-contain ${className}`}
-        />
-    );
-}
 
 export default function AboutPage() {
     return (
@@ -99,6 +45,7 @@ export default function AboutPage() {
                     src="/3.webp"
                     alt="Golden Tree Premium dates and date palm plantation"
                     fill
+                    unoptimized
                     priority
                     sizes="100vw"
                     className="object-cover"
@@ -188,7 +135,7 @@ export default function AboutPage() {
                         </div>
 
                         <Link
-                            href="/all-products"
+                            href="/our-productss"
                             className="mt-7 inline-flex items-center gap-2 bg-[#193D30] px-5 py-3 text-[9px] font-semibold uppercase tracking-widest text-[#FAF0DF] transition hover:bg-[#A4863B]"
                         >
                             Explore Products
@@ -205,6 +152,7 @@ export default function AboutPage() {
                                     src="/5.webp"
                                     alt="Premium dates selection"
                                     fill
+                                    unoptimized
                                     sizes="(max-width: 1024px) 75vw, 380px"
                                     className="object-cover"
                                 />
@@ -218,6 +166,7 @@ export default function AboutPage() {
                                     src="/4.webp"
                                     alt="Carefully selected premium dates"
                                     fill
+                                    unoptimized
                                     sizes="(max-width: 1024px) 75vw, 380px"
                                     className="object-cover"
                                 />
@@ -247,6 +196,7 @@ export default function AboutPage() {
                                     src="/3.webp"
                                     alt="Premium date palm plantation"
                                     fill
+                                    unoptimized
                                     sizes="(max-width: 1024px) 75vw, 380px"
                                     className="object-cover"
                                 />
@@ -299,7 +249,7 @@ export default function AboutPage() {
                         </div>
 
                         <Link
-                            href="/all-products"
+                            href="/our-productss"
                             className="mt-7 inline-flex items-center gap-2 bg-[#193D30] px-5 py-3 text-[9px] font-semibold uppercase tracking-widest text-[#FAF0DF] transition hover:bg-[#A4863B]"
                         >
                             Explore Products
@@ -318,6 +268,7 @@ export default function AboutPage() {
                         src="/image.webp"
                         alt="Golden Tree Premium date palm plantation"
                         fill
+                        unoptimized
                         sizes="100vw"
                         className="object-cover object-center"
                     />
@@ -449,7 +400,7 @@ export default function AboutPage() {
                                             </span>
 
                                             <Link
-                                                href="/contact"
+                                                href="/contact-us"
                                                 aria-label={`Enquire about ${item.title}`}
                                                 className="flex h-7 w-7 shrink-0 items-center justify-center rounded-full bg-[#193D30] text-[#D9BC72] transition hover:bg-[#D9BC72] hover:text-[#193D30]"
                                             >
@@ -483,6 +434,7 @@ export default function AboutPage() {
                                     src="/1.webp"
                                     alt="Premium dates and natural quality"
                                     fill
+                                    unoptimized
                                     sizes="(max-width:768px) 70vw, 350px"
                                     className="object-cover"
                                 />
@@ -496,6 +448,7 @@ export default function AboutPage() {
                                     src="/4.webp"
                                     alt="Different varieties of premium dates"
                                     fill
+                                    unoptimized
                                     sizes="(max-width:768px) 50vw, 250px"
                                     className="object-cover"
                                 />
@@ -509,6 +462,7 @@ export default function AboutPage() {
                                     src="/3.webp"
                                     alt="Golden Tree Premium dates packaging"
                                     fill
+                                    unoptimized
                                     sizes="(max-width:768px) 50vw, 270px"
                                     className="object-cover"
                                 />
@@ -624,7 +578,9 @@ export default function AboutPage() {
                 </div>
             </section>
 
-            <section className="relative overflow-hidden bg-white border-t border-[#193D30] px-5 py-8 sm:px-8 lg:px-14 lg:py-10">
+            <AvailableOn />
+
+            <section className="relative overflow-hidden bg-white px-5 py-8 sm:px-8 lg:px-14 lg:py-10">
 
                 <div className="mx-auto max-w-[1250px]">
 
@@ -776,7 +732,7 @@ export default function AboutPage() {
                                 </p>
 
                                 <Link
-                                    href="/all-products"
+                                    href="/our-productss"
                                     className="mt-6 inline-flex items-center gap-2 border-b border-[#D9BC72] pb-2 text-[9px] font-semibold uppercase tracking-widest text-[#D9BC72] transition hover:text-white"
                                 >
                                     Explore Our Collection

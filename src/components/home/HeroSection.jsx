@@ -198,7 +198,7 @@ export default function HeroSection() {
                                 </a>
 
                                 <a
-                                    href="/about"
+                                    href="/about-us"
                                     className="flex min-h-12 items-center border border-white/60 px-6 text-[10px] font-bold tracking-wider transition hover:bg-white/15"
                                 >
                                     EXPLORE MORE

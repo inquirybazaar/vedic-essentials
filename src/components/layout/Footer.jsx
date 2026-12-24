@@ -20,8 +20,8 @@ const footerLinks = [
     {
         title: "ABOUT US",
         links: [
-            { name: "Our Story", href: "/about" },
-            { name: "Our Values", href: "/about#values" },
+            { name: "Our Story", href: "/about-us" },
+            { name: "Our Values", href: "/about-us#values" },
             { name: "Quality & Sourcing", href: "/quality" },
             { name: "Certifications", href: "/quality" },
         ],
@@ -42,7 +42,7 @@ const footerLinks = [
             { name: "Bulk Orders & Export", href: "/bulk-orders" },
             { name: "Private Labeling", href: "/private-labeling" },
             { name: "Distribution", href: "/distribution" },
-            { name: "Trade Enquiry", href: "/contact" },
+            { name: "Trade Enquiry", href: "/contact-us" },
         ],
     },
     {
@@ -50,7 +50,7 @@ const footerLinks = [
         links: [
             { name: "FAQs", href: "/faq" },
             { name: "Blog & Articles", href: "/blogs" },
-            { name: "Contact Us", href: "/contact" },
+            { name: "Contact Us", href: "/contact-us" },
             { name: "Privacy Policy", href: "/privacy-policy" },
         ],
     },

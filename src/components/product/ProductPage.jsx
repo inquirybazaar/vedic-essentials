@@ -71,7 +71,7 @@ function Detail({ product, products }) {
         ...others.filter((p) => p.categorySlug !== product.categorySlug),
     ].slice(0, 3);
 
-    const contact = `/contact?${new URLSearchParams({ product: product.name, pack: pack.weight, quantity: qty })}`;
+    const contact = `/contact-us?${new URLSearchParams({ product: product.name, pack: pack.weight, quantity: qty })}`;
     const message = `Hello, I want to enquire about ${product.name}.\nPack: ${pack.weight}\nQuantity: ${qty}\nTotal: ${money(total)}`;
 
     const photo = (cls, sizes = "50vw", priority = false) => (

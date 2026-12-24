@@ -55,6 +55,7 @@ export default function AllProducts({ initialCategory = "All Products" }) {
                     src="/1.webp"
                     alt="Golden Tree Premium dates and date palm plantation"
                     fill
+                    unoptimized
                     priority
                     sizes="100vw"
                     className="object-cover"
@@ -105,7 +106,7 @@ export default function AllProducts({ initialCategory = "All Products" }) {
 
                             <div className="space-y-1">
                                 <Link
-                                    href="/all-products"
+                                    href="/our-productss"
                                     className={`flex w-full items-center justify-between border-b border-[#F0EDE6] py-3 text-left text-sm transition ${activeCategory === "All Products"
                                         ? "font-semibold text-[#193D30]"
                                         : "text-gray-500 hover:text-[#193D30]"
@@ -219,6 +220,7 @@ export default function AllProducts({ initialCategory = "All Products" }) {
                                                     src={product.image}
                                                     alt={product.name}
                                                     fill
+                                                    unoptimized
                                                     sizes="(max-width: 640px) 50vw, (max-width: 1024px) 33vw, 25vw"
                                                     className="object-contain p-4 transition-transform duration-700 group-hover:scale-105 sm:p-6"
                                                 />

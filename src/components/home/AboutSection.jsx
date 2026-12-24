@@ -101,7 +101,7 @@ export default function AboutSection() {
                     </motion.p>
 
                     <motion.a
-                        href="/about"
+                        href="/about-us"
                         initial={{ opacity: 0, y: 15 }}
                         whileInView={{ opacity: 1, y: 0 }}
                         viewport={{ once: true }}

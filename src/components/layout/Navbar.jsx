@@ -18,7 +18,7 @@ const navLinks = [
         name: "Our Products",
         href: "/our-products",
         dropdown: [
-            { name: "All Products", href: "/all-products" },
+            { name: "All Products", href: "/our-productss" },
             { name: "Ajwa Dates", href: "/ajwa-dates" },
             { name: "Medjoul Dates", href: "/medjoul-dates" },
             { name: "Kimia Dates", href: "/kimia-dates" },
@@ -67,6 +67,7 @@ export default function Navbar() {
                             src="/logo-2.webp"
                             alt="Vedic Essentials"
                             width={250}
+                            unoptimized
                             height={100}
                             priority
                             className={`h-auto w-[155px] object-contain transition-all duration-300 sm:w-[180px] lg:w-[200px] ${scrolled ? "" : "brightness-0 invert"

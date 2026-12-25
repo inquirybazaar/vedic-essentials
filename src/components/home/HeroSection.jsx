@@ -8,36 +8,44 @@ import { ArrowUpRight } from "lucide-react";
 
 const products = [
     {
-        name: "Farad Dates",
-        image: "/products/farad-dates.webp",
-        background: "#80643a",
-        accent: "#e8c653",
+        name: "Fard Dates",
+        image: "/products/fard.webp",
+        background: "#075B27",
+        accent: "#F5D65C",
         description:
-            "Experience the rich taste and natural sweetness of premium Farad Dates, carefully selected for exceptional quality.",
+            "Experience the rich taste and distinctive texture of premium Fard Dates, selected for exceptional quality.",
     },
     {
-        name: "Black Dates",
-        image: "/products/king-black-dates.webp",
-        background: "#a79a50",
-        accent: "#f1d968",
+        name: "Chocolate Dates",
+        image: "/products/coco-dates.webp",
+        background: "#48205F",
+        accent: "#F0D6A0",
         description:
-            "Discover the rich, naturally sweet flavour of King Black Dates, sourced from trusted farmers.",
+            "Indulge in the delicious combination of premium dates and rich chocolate for a truly delightful treat.",
     },
     {
-        name: "Noor Dates",
-        image: "/products/noor-dates.webp",
-        background: "#63301e",
-        accent: "#d9a849",
+        name: "Arabian Dates",
+        image: "/products/arabian-dates.webp",
+        background: "#C98B05",
+        accent: "#17277D",
         description:
-            "Enjoy the delightful taste and premium quality of Noor Dates, selected for every special moment.",
+            "Experience the rich taste and natural sweetness of Arabian Dates, carefully selected for premium quality and delightful moments.",
     },
     {
         name: "Seedless Dates",
         image: "/products/seedless-dates.webp",
-        background: "#852e2b",
-        accent: "#f2a16b",
+        background: "#821E25",
+        accent: "#F0CE77",
         description:
-            "Naturally delicious and ready to enjoy. Experience the goodness of Golden Tree Seedless Dates.",
+            "Enjoy the natural sweetness of Golden Tree Seedless Dates, deliciously convenient and ready to enjoy.",
+    },
+    {
+        name: "Zahidi Dates",
+        image: "/products/zahidi.webp",
+        background: "#713B20",
+        accent: "#F4A51C",
+        description:
+            "Discover the delicious taste of Zahidi Dates, with their distinctive golden-brown appearance and naturally sweet flavour.",
     },
 ];
 
@@ -240,7 +248,9 @@ export default function HeroSection() {
 
                     <div className="absolute bottom-1 right-0 z-20 font-serif text-2xl md:bottom-5 md:text-4xl">
                         0{active + 1}
-                        <span className="ml-1 text-xs text-white/60">/ 04</span>
+                        <span className="ml-1 text-xs text-white/60">
+                            / {String(products.length).padStart(2, "0")}
+                        </span>
                     </div>
                 </div>
             </div>

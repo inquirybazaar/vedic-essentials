@@ -56,6 +56,7 @@ function ProductImageSlider({ images = [], productName }) {
                                     alt={image.alt || productName}
                                     fill
                                     priority={index === 0}
+                                    unoptimized
                                     sizes="(min-width:768px) 60vw, 90vw"
                                     className="object-contain drop-shadow-xl"
                                 />
@@ -123,6 +124,7 @@ function ProductBenefits() {
                     src="/aboutimg.webp"
                     alt="Fresh dates hanging from a date palm"
                     width={600}
+                    unoptimized
                     height={700}
                     className="h-auto w-full object-contain"
                 />
@@ -140,6 +142,7 @@ function ProductBenefits() {
                     src="/gg.webp"
                     alt="Date palm leaves with clusters of dates"
                     width={600}
+                    unoptimized
                     height={700}
                     className="h-auto w-full object-contain"
                 />
@@ -263,27 +266,6 @@ export default function ProductPage({ product, products = [] }) {
     if (!product?.packs?.length) return <p className="p-10 text-center">Product not available.</p>;
     return <Detail key={product.id} product={product} products={products} />;
 }
-
-const features = [
-    {
-        icon: Leaf,
-        title: "Natural Goodness",
-        description:
-            "Enjoy the naturally rich taste, soft texture and wholesome goodness of carefully selected dates.",
-    },
-    {
-        icon: Award,
-        title: "Premium Quality",
-        description:
-            "Each selection is made with attention to quality, appearance and the distinctive character of every variety.",
-    },
-    {
-        icon: Package,
-        title: "Careful Packaging",
-        description:
-            "Thoughtfully packed to help maintain freshness and deliver a premium experience.",
-    },
-];
 
 function Detail({ product, products }) {
     const [packId, setPackId] = useState(product.packs[0].id);

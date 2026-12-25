@@ -146,7 +146,7 @@ export default function ProductShowcase() {
 
                             {/* PRODUCT IMAGE */}
                             <a
-                                href="/shop"
+                                href="/our-products"
                                 aria-label={`View ${product.name}`}
                                 className="relative flex aspect-[1.15/1] w-full items-center justify-center overflow-hidden border border-[#E8DDBD] bg-[#FAF9F5] p-3 sm:p-4"
                             >
@@ -175,7 +175,7 @@ export default function ProductShowcase() {
 
                             {/* BUY BUTTON */}
                             <a
-                                href="/shop"
+                                href="/our-products"
                                 className="mt-2 inline-flex items-center gap-2 rounded-full bg-[#A45D30] px-4 py-2 text-[10px] font-semibold text-white transition-all duration-300 hover:bg-[#193D30] hover:shadow-md"
                             >
 

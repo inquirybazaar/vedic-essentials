@@ -231,7 +231,7 @@ export default function ProductSlider() {
                                 </p>
 
                                 <Link
-                                    href="/shop"
+                                    href="/our-products"
                                     className="mt-3 inline-flex min-h-8 items-center gap-2 border border-current px-3 text-[9px] font-bold transition-all duration-300 hover:bg-white hover:text-[#252525] sm:mt-6 sm:min-h-11 sm:px-5 sm:text-xs"
                                 >
                                     Shop Now

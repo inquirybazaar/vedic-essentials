@@ -123,7 +123,7 @@ export default function DateCategories() {
                     >
                         {categories.map((category, i) => (
                             <motion.a
-                                href="/shop"
+                                href="/our-products"
                                 key={category.name}
                                 ref={(el) => (cardsRef.current[i] = el)}
                                 initial={{ opacity: 0, y: 20 }}

@@ -1,12 +1,13 @@
 import { CheckCircle2, Send } from 'lucide-react';
 import React, { useState } from 'react'
 
-export default function Form() {
+export default function Form({ productName = "" }) {
     const [formData, setFormData] = useState({
         name: "",
         email: "",
         phone: "",
         message: "",
+        product: productName,
     });
 
     const [submitted, setSubmitted] = useState(false);

@@ -16,6 +16,7 @@ import {
 
 import "swiper/css";
 import "swiper/css/pagination";
+import ContactPopup from "../layout/ContactPopup";
 
 const serif = Cormorant_Garamond({ subsets: ["latin"], weight: ["500", "600", "700"] });
 const PHONE = "918750501570";
@@ -268,6 +269,7 @@ export default function ProductPage({ product, products = [] }) {
 }
 
 function Detail({ product, products }) {
+    const [contactOpen, setContactOpen] = useState(false);
     const [packId, setPackId] = useState(product.packs[0].id);
     const [qty, setQty] = useState(1);
     const pack = product.packs.find((p) => p.id === packId) ?? product.packs[0];
@@ -317,7 +319,7 @@ function Detail({ product, products }) {
                             <span className={`${title} text-4xl text-[#D9BC72]`}>{money(pack.price)}</span>
                             {off > 0 && <><del className="text-sm text-[#F5EBD6]/70">{money(pack.oldPrice)}</del><span className="text-xs">{off}% off</span></>}
                         </p>
-                        <Link href={contact} className={`${pill} mt-5`}><Send size={18} />Inquiry Now</Link>
+                        <button onClick={() => setContactOpen(true)} className={`${pill} mt-5`}><Send size={18} />Inquiry Now</button>
                     </div>
                     <ProductImageSlider
                         images={product.images}
@@ -476,10 +478,10 @@ function Detail({ product, products }) {
                                     }}
                                 />
 
-                                <Link href={contact} className={pill}>
+                                <button onClick={() => setContactOpen(true)} className={pill}>
                                     Enquire Now
                                     <ArrowUpRight size={14} />
-                                </Link>
+                                </button>
                             </div>
 
                             {photo(
@@ -655,6 +657,12 @@ function Detail({ product, products }) {
             )}
 
             <ProductBenefits />
+
+            <ContactPopup
+                open={contactOpen}
+                onClose={() => setContactOpen(false)}
+                productName={product.name}
+            />
         </main>
     );
 }

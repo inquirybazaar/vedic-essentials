@@ -5,6 +5,7 @@ import { useEffect, useRef, useState, useCallback } from "react";
 import { motion, AnimatePresence } from "framer-motion";
 import gsap from "gsap";
 import { ArrowUpRight } from "lucide-react";
+import ContactPopup from "../layout/ContactPopup";
 
 const products = [
     {
@@ -51,7 +52,7 @@ const products = [
 
 export default function HeroSection() {
     const [active, setActive] = useState(0);
-
+    const [contactOpen, setContactOpen] = useState(false);
     const heroRef = useRef(null);
     const productRef = useRef(null);
     const activeRef = useRef(0);
@@ -158,11 +159,8 @@ export default function HeroSection() {
         startAutoplay();
     };
 
-    return (
-        <section
-            ref={heroRef}
-            className="relative isolate flex min-h-[95svh] w-full flex-col overflow-hidden text-white"
-        >
+    return (<>
+        <section ref={heroRef} className="relative isolate flex min-h-[95svh] w-full flex-col overflow-hidden text-white">
             {/* Hero Content */}
             <div className="mx-auto grid w-full max-w-[1600px] flex-1 grid-cols-1 items-center gap-2 px-6 pt-8 md:px-12 lg:grid-cols-[1fr_1.05fr] lg:px-20 lg:pt-15">
                 {/* Left content */}
@@ -195,7 +193,7 @@ export default function HeroSection() {
 
                             <div className="mt-5 flex flex-wrap items-center justify-center gap-3 lg:justify-start">
                                 <a
-                                    href="/shop"
+                                    href="/our-products"
                                     className="group flex min-h-12 items-center gap-5 bg-white px-6 text-[10px] font-extrabold tracking-wider text-[#30251b] transition hover:-translate-y-1 hover:bg-[#e8cf85]"
                                 >
                                     ORDER NOW
@@ -205,12 +203,13 @@ export default function HeroSection() {
                                     />
                                 </a>
 
-                                <a
-                                    href="/about-us"
+                                <button
+                                    type="button"
+                                    onClick={() => setContactOpen(true)}
                                     className="flex min-h-12 items-center border border-white/60 px-6 text-[10px] font-bold tracking-wider transition hover:bg-white/15"
                                 >
                                     EXPLORE MORE
-                                </a>
+                                </button>
                             </div>
                         </motion.div>
                     </AnimatePresence>
@@ -255,5 +254,12 @@ export default function HeroSection() {
                 </div>
             </div>
         </section>
+
+        <ContactPopup
+            open={contactOpen}
+            onClose={() => setContactOpen(false)}
+            productName={product.name}
+        />
+    </>
     );
 }

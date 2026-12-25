@@ -41,20 +41,37 @@ html.lenis body {
   overflow: hidden;
 }
 
- .industry-pagination .swiper-pagination-bullet {
-        width: 6px;
-        height: 6px;
-        opacity: 1;
-        background: #D9BC72;
-        transition: all 0.3s ease;
-    }
+.industry-pagination .swiper-pagination-bullet {
+  width: 6px;
+  height: 6px;
+  opacity: 1;
+  background: #D9BC72;
+  transition: all 0.3s ease;
+}
 
-    .industry-pagination .swiper-pagination-bullet-active {
-        width: 22px;
-        border-radius: 10px;
-        background: #193D30;
-    }
+.industry-pagination .swiper-pagination-bullet-active {
+  width: 22px;
+  border-radius: 10px;
+  background: #193D30;
+}
 
-    .industry-swiper .swiper-slide {
-        height: auto;
-    }
+.industry-swiper .swiper-slide {
+  height: auto;
+}
+
+.product-image-slider .swiper-pagination {
+  bottom: 50px !important;
+}
+
+.product-image-slider .swiper-pagination-bullet {
+  width: 7px;
+  height: 7px;
+  background: #A4863B;
+  opacity: 0.4;
+}
+
+.product-image-slider .swiper-pagination-bullet-active {
+  width: 20px;
+  border-radius: 10px;
+  opacity: 1;
+}

@@ -70,6 +70,15 @@ export default function DateCategories() {
         return () => clearInterval(timerRef.current);
     }, [nextSlide]);
 
+    const rotations = [
+        "-rotate-22",
+        "rotate-15",
+        "-rotate-10",
+        "rotate-16",
+        "-rotate-13",
+        "rotate-23",
+    ];
+
     return (
         <section className="relative overflow-hidden bg-[#fff] py-6 sm:py-8 lg:py-10">
 
@@ -135,54 +144,52 @@ export default function DateCategories() {
                                 }}
                                 className="group w-1/3 shrink-0 px-1.5 sm:px-2 md:w-1/6"
                             >
-                                <div className="relative h-full overflow-hidden rounded-2xl border border-[#193D30]/10 bg-white transition-all duration-500 group-hover:-translate-y-2 group-hover:border-[#A4863B]/50 group-hover:shadow-[0_18px_45px_rgba(25,61,48,0.10)]">
+                                <div className="relative flex h-full flex-col overflow-hidden rounded-2xl bg-[#F1F2EF] transition-all duration-500 hover:-translate-y-1 hover:shadow-xl">
 
-                                    {/* Image area */}
-                                    <div className="relative flex aspect-[4/4.3] items-center justify-center overflow-hidden bg-[#F5F1E8] p-3 sm:p-4 lg:p-5">
-
-                                        <span className="absolute left-3 top-3 font-serif text-xs text-[#A4863B]/70">
-                                            {category.number}
-                                        </span>
-
-                                        <div className="absolute inset-0 bg-gradient-to-br from-white/50 via-transparent to-[#A4863B]/10" />
+                                    {/* Product image */}
+                                    <div className="relative flex aspect-[4/4.2] items-center justify-center overflow-hidden p-4 sm:p-5 lg:p-6">
 
                                         <motion.img
                                             src={category.image}
                                             alt={category.name}
                                             loading="lazy"
                                             draggable="false"
-                                            className="relative z-10 h-full w-full object-contain drop-shadow-[0_12px_12px_rgba(0,0,0,0.08)]"
-                                            whileHover={{
-                                                scale: 1.12,
-                                                rotate: -4,
-                                            }}
+                                            className={`relative z-10 h-full w-full object-contain drop-shadow-[0_12px_14px_rgba(0,0,0,0.12)] ${rotations[i % rotations.length]} transition-transform duration-500 group-hover:rotate-0`}
+                                            whileHover={{ scale: 1.12 }}
                                             transition={{
                                                 duration: 0.5,
                                                 ease: "easeOut",
                                             }}
                                         />
 
-                                        <div className="absolute bottom-3 right-3 grid size-7 place-items-center rounded-full bg-white text-[#193D30] opacity-0 shadow-sm transition-all duration-300 group-hover:opacity-100">
-                                            <ArrowUpRight size={15} />
-                                        </div>
+                                        {/* Product number */}
+                                        <span className="absolute left-3 top-3 z-20 rounded-full bg-white/80 px-2.5 py-1 text-[9px] font-medium text-[#193D30]">
+                                            {category.number}
+                                        </span>
                                     </div>
 
-                                    {/* Card details */}
-                                    <div className="flex items-center justify-between gap-1 px-2.5 py-4 sm:px-3 sm:py-3 lg:px-4">
+                                    {/* Card bottom */}
+                                    <div className="flex items-center justify-between gap-2 px-1 pb-1 pt-1 sm:px-2 sm:pb-2">
+
                                         <div className="min-w-0">
-                                            <h3 className="truncate font-serif text-xs font-semibold text-[#193D30] sm:text-sm lg:text-base">
+                                            <h3 className="truncate text-xs font-semibold text-[#193D30] sm:text-sm">
                                                 {category.name}
                                             </h3>
 
-                                            <span className="mt-1.5 block h-px w-5 bg-[#A4863B] transition-all duration-500 group-hover:w-10" />
+                                            {/* <span className="mt-1 block text-[9px] text-[#77776B]">
+                                                Premium Quality Dates
+                                            </span> */}
                                         </div>
 
-                                        <ArrowUpRight
-                                            size={16}
-                                            className="shrink-0 text-[#A4863B] transition-transform duration-300 group-hover:-translate-y-1 group-hover:translate-x-1"
-                                        />
+                                        {/* View button */}
+                                        <span className="flex shrink-0 items-center gap-1.5 rounded-lg bg-[#193D30] px-3 py-2 text-[9px] font-semibold uppercase tracking-wider text-white transition-all duration-300 group-hover:bg-[#A4863B]">
+                                            View
+                                            <ArrowUpRight
+                                                size={13}
+                                                className="transition-transform duration-300 group-hover:-translate-y-0.5 group-hover:translate-x-0.5"
+                                            />
+                                        </span>
                                     </div>
-
                                 </div>
                             </motion.a>
                         ))}

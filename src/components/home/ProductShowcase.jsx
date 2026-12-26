@@ -8,27 +8,27 @@ import Link from "next/link";
 const products = [
     {
         name: "Ajwa Dates",
-        image: "/products/Ajwa-Dates.webp",
+        image: "/products/ajwa-bottle.webp",
     },
     {
         name: "Kimia Premium",
         image: "/products/Kimia-Premium.webp",
     },
     {
-        name: "Kimia Gold",
-        image: "/products/Kimia-Gold.webp",
+        name: "Arabian Dates",
+        image: "/products/arabian-dates.webp",
     },
     {
-        name: "Medjoul Dates",
-        image: "/products/Medjoul-Dates.webp",
+        name: "Zahidi Dates",
+        image: "/products/zahidi.webp",
     },
     {
-        name: "Safawi Dates",
-        image: "/products/Safawi-Dates.webp",
+        name: "Cocolate Dates",
+        image: "/products/coco-dates.webp",
     },
     {
-        name: "Mabroom Dates",
-        image: "/products/Mabroom-Dates.webp",
+        name: "Fard Dates",
+        image: "/products/fard.webp",
     },
 ];
 

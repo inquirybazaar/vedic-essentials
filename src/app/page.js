@@ -13,6 +13,7 @@ import VideoReels from '@/components/home/VideoReels'
 import ScrollVideoSection from '@/components/home/VideoSection'
 import WhoWeServe from '@/components/home/WhoWeServe'
 import WhyUs from '@/components/home/WhyUs'
+import CtaSection from '@/components/layout/CtaSection'
 import React from 'react'
 
 export default function page() {
@@ -20,6 +21,7 @@ export default function page() {
     <div className=''>
       <HeroSection />
       <DateCategories />
+      <CtaSection />
       <AboutSection />
       <ProductSlider />
       <DateShowcase />

@@ -10,7 +10,7 @@ export default function VideoHero() {
         const video = videoRef.current;
 
         if (video) {
-            video.playbackRate = 2; // 2x speed
+            video.playbackRate = 1.6; // 2x speed
             video.play().catch(() => { });
         }
     }, []);

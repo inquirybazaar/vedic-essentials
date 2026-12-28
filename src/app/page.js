@@ -9,6 +9,7 @@ import HowWeWork from '@/components/home/HowWeWork'
 import ProductShowcase from '@/components/home/ProductShowcase'
 import ProductSlider from '@/components/home/ProductSlider'
 import Testimonials from '@/components/home/Testimonials'
+import VideoHero from '@/components/home/VideoHero'
 import VideoReels from '@/components/home/VideoReels'
 import ScrollVideoSection from '@/components/home/VideoSection'
 import WhoWeServe from '@/components/home/WhoWeServe'
@@ -19,7 +20,8 @@ import React from 'react'
 export default function page() {
   return (
     <div className=''>
-      <HeroSection />
+      <VideoHero />
+      {/* <HeroSection /> */}
       {/* <DateCategories /> */}
       <CtaSection />
       <AboutSection />

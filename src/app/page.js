@@ -20,7 +20,7 @@ export default function page() {
   return (
     <div className=''>
       <HeroSection />
-      <DateCategories />
+      {/* <DateCategories /> */}
       <CtaSection />
       <AboutSection />
       <ProductSlider />

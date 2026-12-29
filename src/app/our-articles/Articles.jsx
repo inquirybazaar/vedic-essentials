@@ -2,7 +2,7 @@ import Link from "next/link";
 import { ArrowUpRight, CalendarDays } from "lucide-react";
 import Image from "next/image";
 
-const title = "font-serif font-bold leading-tight";
+const title = " font-bold leading-tight";
 
 export default function Articles({ articles = [] }) {
     return (
@@ -31,7 +31,7 @@ export default function Articles({ articles = [] }) {
                         <span className="h-px w-7 bg-[#D9BC72]" />
                     </span>
 
-                    <h1 className={`font-serif mt-5 text-5xl font-semibold text-[#FAF0DF] sm:text-6xl lg:text-7xl`}>
+                    <h1 className={` mt-5 text-5xl font-semibold text-[#FAF0DF] sm:text-6xl lg:text-7xl`}>
                         Stories Of Natural Goodness
                     </h1>
 

@@ -95,7 +95,7 @@ export default function Testimonials() {
                                     ))}
                                 </div>
 
-                                <h3 className="font-serif text-xl text-[#193D30] sm:text-2xl">
+                                <h3 className=" text-xl text-[#193D30] sm:text-2xl">
                                     Quality worth sharing.
                                 </h3>
 
@@ -157,7 +157,7 @@ export default function Testimonials() {
                                     BUILT ON TRUST
                                 </span>
 
-                                <h3 className="mt-3 font-serif text-xl text-[#193D30] sm:text-2xl">
+                                <h3 className="mt-3  text-xl text-[#193D30] sm:text-2xl">
                                     Every connection matters.
                                 </h3>
 
@@ -182,7 +182,7 @@ export default function Testimonials() {
                             </span>
                         </div>
 
-                        <h2 className="font-serif text-3xl text-[#193D30] sm:text-4xl lg:text-5xl">
+                        <h2 className="font-semibold text-3xl text-[#193D30] sm:text-4xl lg:text-5xl">
                             Words that mean more.
                         </h2>
                     </div>
@@ -266,7 +266,7 @@ export default function Testimonials() {
 
                                     <div className="mt-7 flex items-center gap-3 border-t border-[#EFEEE8] pt-5">
 
-                                        <div className="grid size-10 shrink-0 place-items-center rounded-full bg-[#E9EEDF] font-serif text-sm text-[#193D30]">
+                                        <div className="grid size-10 shrink-0 place-items-center rounded-full bg-[#E9EEDF]  text-sm text-[#193D30]">
                                             {review.initials}
                                         </div>
 

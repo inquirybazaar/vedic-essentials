@@ -112,7 +112,7 @@ export default function Footer() {
                             <span className="h-px w-10 bg-[#A4863B]" />
                         </div>
 
-                        <h2 className="font-serif text-4xl leading-[1.1] text-[#193D30] sm:text-5xl md:text-6xl">
+                        <h2 className="font-semibold text-4xl leading-[1.1] text-[#193D30] sm:text-5xl md:text-6xl">
                             Partner with Golden
                             <br className="hidden sm:block" />
                             Tree Premium.

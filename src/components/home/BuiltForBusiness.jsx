@@ -142,7 +142,7 @@ export default function BuiltForBusiness() {
                                     Golden Tree Premium
                                 </span>
 
-                                <h3 className="mt-2 font-serif text-xl sm:text-3xl">
+                                <h3 className="mt-2  text-xl sm:text-3xl">
                                     From Nature, With Care.
                                 </h3>
                             </div>
@@ -171,7 +171,7 @@ export default function BuiltForBusiness() {
                             initial="hidden"
                             whileInView="visible"
                             viewport={{ once: true }}
-                            className="max-w-[650px] font-serif text-[clamp(38px,5vw,66px)] leading-[1.05] tracking-[-1.5px] text-[#193D30]"
+                            className="max-w-[650px] font-semibold text-[clamp(38px,5vw,66px)] leading-[1.05] tracking-[-1.5px] text-[#193D30]"
                         >
                             More than products.
                             <br />
@@ -210,7 +210,7 @@ export default function BuiltForBusiness() {
 
                                         </div>
 
-                                        <h3 className="font-serif text-lg leading-tight text-[#193D30] sm:text-xl">
+                                        <h3 className=" text-lg leading-tight text-[#193D30] sm:text-xl">
                                             {item.title}
                                         </h3>
 

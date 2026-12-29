@@ -78,7 +78,7 @@ export default async function Dashboard() {
                         Overview
                     </p>
 
-                    <h1 className="font-serif text-3xl text-[#193D30] sm:text-4xl">
+                    <h1 className=" text-3xl text-[#193D30] sm:text-4xl">
                         Dashboard
                     </h1>
 
@@ -122,7 +122,7 @@ export default async function Dashboard() {
                                 {stat.title}
                             </h3>
 
-                            <p className="mt-2 font-serif text-4xl text-[#193D30]">
+                            <p className="mt-2  text-4xl text-[#193D30]">
                                 {stat.value.toLocaleString("en-IN")}
                             </p>
 
@@ -136,7 +136,7 @@ export default async function Dashboard() {
 
             {/* Quick Actions */}
             <div className="mt-9 rounded-xl border border-[#193D30]/10 bg-white p-6 sm:p-8">
-                <h2 className="font-serif text-2xl text-[#193D30]">
+                <h2 className=" text-2xl text-[#193D30]">
                     Quick Actions
                 </h2>
 

@@ -177,7 +177,7 @@
 //                                 PREMIUM QUALITY DATES
 //                             </span>
 
-//                             <h1 className="font-serif text-nowrap text-[clamp(36px,5.5vw,65px)] font-black uppercase leading-[1]"
+//                             <h1 className=" text-nowrap text-[clamp(36px,5.5vw,65px)] font-black uppercase leading-[1]"
 //                                 style={{ color: product.accent }}
 //                             >
 //                                 DISCOVER THE
@@ -245,7 +245,7 @@
 //                         draggable="false"
 //                     />
 
-//                     <div className="absolute bottom-1 right-0 z-20 font-serif text-2xl md:bottom-5 md:text-4xl">
+//                     <div className="absolute bottom-1 right-0 z-20  text-2xl md:bottom-5 md:text-4xl">
 //                         0{active + 1}
 //                         <span className="ml-1 text-xs text-white/60">
 //                             / {String(products.length).padStart(2, "0")}

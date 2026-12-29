@@ -96,7 +96,7 @@ export default function WhyUs() {
                             </span>
                         </div>
 
-                        <h2 className="font-serif text-4xl leading-tight text-[#193D30] sm:text-5xl lg:text-6xl">
+                        <h2 className="text-4xl font-semibold leading-tight text-[#193D30] sm:text-5xl lg:text-6xl">
                             Why Choose Us?
                         </h2>
                     </div>
@@ -132,7 +132,7 @@ export default function WhyUs() {
                                     WHY VEDIC ESSENTIALS / {current.number}
                                 </span>
 
-                                <h3 className="mt-5 max-w-[390px] font-serif text-3xl leading-tight text-[#193D30] sm:text-4xl">
+                                <h3 className="mt-5 font-semibold max-w-[390px] text-3xl text-[#193D30] sm:text-4xl">
                                     {current.title}
                                 </h3>
 
@@ -287,7 +287,7 @@ export default function WhyUs() {
                                     transition={{ duration: 0.35 }}
                                 >
 
-                                    <h3 className="max-w-[550px] font-serif text-2xl leading-tight text-[#193D30] sm:text-3xl">
+                                    <h3 className="max-w-[550px] font-semibold text-2xl leading-tight text-[#193D30] sm:text-3xl">
                                         Quality that makes every choice special.
                                     </h3>
 

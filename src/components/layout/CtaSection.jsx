@@ -327,7 +327,7 @@ export default function CtaSection({
                                                     />
                                                 </div>
 
-                                                <h3 className="mt-1 text-center font-serif text-sm font-semibold text-[#193D30] sm:text-base">
+                                                <h3 className="mt-1 text-center  text-sm font-semibold text-[#193D30] sm:text-base">
                                                     {category.name}
                                                 </h3>
 

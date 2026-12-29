@@ -102,7 +102,7 @@ export default function ContactPopup({
                                         Let's Connect
                                     </span>
 
-                                    <h2 className="mt-1 font-serif text-3xl font-bold sm:text-4xl">
+                                    <h2 className="mt-1  text-3xl font-bold sm:text-4xl">
                                         Let's Make
                                         <span className="block text-[#D9BC72]">
                                             Something Great.
@@ -200,7 +200,7 @@ export default function ContactPopup({
                                     Enquiry Form
                                 </span>
 
-                                <h3 className="font-serif text-3xl font-bold text-[#193D30] sm:text-4xl">
+                                <h3 className=" text-3xl font-bold text-[#193D30] sm:text-4xl">
                                     Send Us A Message
                                 </h3>
 

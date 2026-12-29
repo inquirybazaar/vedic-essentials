@@ -66,7 +66,7 @@ export default async function SingleArticlePage({ params }) {
                         Vedic Essentials Journal
                     </span>
 
-                    <h1 className="font-serif text-4xl font-bold leading-tight md:text-6xl">
+                    <h1 className=" text-4xl font-bold leading-tight md:text-6xl">
                         {article.title}
                     </h1>
 
@@ -105,9 +105,9 @@ export default async function SingleArticlePage({ params }) {
                         className="
                             article-content
                             text-sm leading-8 text-[#55594F]
-                            [&_h2]:mb-4 [&_h2]:mt-10 [&_h2]:font-serif
+                            [&_h2]:mb-4 [&_h2]:mt-10 [&_h2]:
                             [&_h2]:text-3xl [&_h2]:font-bold [&_h2]:text-[#193D30]
-                            [&_h3]:mb-3 [&_h3]:mt-8 [&_h3]:font-serif
+                            [&_h3]:mb-3 [&_h3]:mt-8 [&_h3]:
                             [&_h3]:text-2xl [&_h3]:font-bold [&_h3]:text-[#193D30]
                             [&_p]:mb-5
                             [&_ul]:mb-5 [&_ul]:ml-6 [&_ul]:list-disc

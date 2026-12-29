@@ -65,7 +65,7 @@ export default function AdminSidebar({ open, setOpen }) {
                 {/* Brand */}
                 <div className="flex h-[90px] items-center justify-between border-b border-white/10 px-6">
                     <div>
-                        <h2 className="font-serif text-2xl">
+                        <h2 className=" text-2xl">
                             Golden Tree
                         </h2>
                         <span className="text-[10px] uppercase tracking-[0.3em] text-[#D9BC72]">
@@ -99,8 +99,8 @@ export default function AdminSidebar({ open, setOpen }) {
                                 href={item.href}
                                 onClick={() => setOpen(false)}
                                 className={`flex items-center gap-3 rounded-lg px-4 py-3 text-sm transition ${active
-                                        ? "bg-[#D9BC72] font-semibold text-[#193D30]"
-                                        : "text-white/70 hover:bg-white/10 hover:text-white"
+                                    ? "bg-[#D9BC72] font-semibold text-[#193D30]"
+                                    : "text-white/70 hover:bg-white/10 hover:text-white"
                                     }`}
                             >
                                 <Icon size={19} />

@@ -1,7 +1,9 @@
 import AboutSection from '@/components/home/AboutSection'
 import AvailableOn from '@/components/home/AvailableOn'
 import BuiltForBusiness from '@/components/home/BuiltForBusiness'
+import ChooseDateSection from '@/components/home/ChooseDateSection'
 import DateCategories from '@/components/home/DateCategories'
+import DateJourneySection from '@/components/home/DateJourneySection'
 import DateShowcase from '@/components/home/DateShowcase'
 import FAQSection from '@/components/home/FAQSection'
 import HeroSection from '@/components/home/HeroSection'
@@ -22,9 +24,11 @@ export default function page() {
     <div className=''>
       <VideoHero />
       {/* <HeroSection /> */}
-      {/* <DateCategories /> */}
-      <CtaSection />
-      <AboutSection />
+      <DateCategories />
+      <ChooseDateSection />
+      {/* <CtaSection /> */}
+      <DateJourneySection />
+      {/* <AboutSection /> */}
       <ProductSlider />
       <DateShowcase />
       <WhyUs />

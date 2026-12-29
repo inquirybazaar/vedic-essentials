@@ -181,9 +181,9 @@ export default function ScrollVideoSection() {
                     </div>
 
                     {/* Heading */}
-                    <h2 className="font-serif text-[clamp(2.8rem,6vw,5rem)] leading-[1.05] tracking-[-0.035em]">
+                    <h2 className="font-semibold text-[clamp(2.8rem,6vw,5rem)] leading-[1.05] tracking-[-0.035em]">
                         Nature's Finest.
-                        <span className="block italic text-[#D9BC72]">
+                        <span className="block text-[#D9BC72]">
                             Perfectly Delivered.
                         </span>
                     </h2>

@@ -99,7 +99,7 @@ export default function DateShowcase() {
                                         />
                                         {/* Product Name */}
                                         <div className="relative z-10 flex h-[48px] w-full shrink-0 items-center justify-center text-center">
-                                            <h3 className="whitespace-nowrap font-serif text-xl font-bold text-[#193D30] sm:text-2xl lg:text-[27px]">
+                                            <h3 className="whitespace-nowrap text-xl font-bold text-[#193D30] sm:text-2xl lg:text-[27px]">
                                                 {bowl.name}
                                             </h3>
                                         </div>

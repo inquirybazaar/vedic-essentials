@@ -99,12 +99,11 @@ export default function Navbar() {
     return (
         <>
             <header className={`fixed left-0 top-0 z-50 w-full transition-all duration-500 ${scrolled
-                ? "border-b border-[#E9E0CD] bg-[#FAF9F5]/95 shadow-md backdrop-blur-xl"
-                : "border-b border-white/15 bg-[#193D30]/10 backdrop-blur-sm"
+                ? "bg-[#FAF9F5]/95 shadow-md backdrop-blur-md"
+                : ""
                 }`}
             >
                 <nav className="mx-auto max-w-[1450px] px-5 sm:px-8 lg:px-12">
-
                     {/* MAIN NAVBAR */}
                     <div className="flex h-[70px] items-center justify-between lg:h-[82px]">
                         {/* LOGO */}
@@ -214,7 +213,7 @@ export default function Navbar() {
                                                                     Explore Collection
                                                                 </p>
 
-                                                                <h3 className="mt-1 font-serif text-2xl text-[#193D30]">
+                                                                <h3 className="mt-1  text-2xl text-[#193D30]">
                                                                     {selectedCategory?.name || "Our Products"}
                                                                 </h3>
                                                             </div>
@@ -290,7 +289,7 @@ export default function Navbar() {
                                                             }).length === 0 && (
                                                                 <div className="flex min-h-[180px] items-center justify-center text-center">
                                                                     <div>
-                                                                        <p className="font-serif text-lg text-[#193D30]">
+                                                                        <p className=" text-lg text-[#193D30]">
                                                                             No Products Available
                                                                         </p>
                                                                         <p className="mt-1 text-xs text-gray-500">

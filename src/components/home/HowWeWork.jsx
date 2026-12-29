@@ -82,7 +82,7 @@ export default function HowWeWork() {
                             whileInView={{ opacity: 1, y: 0 }}
                             viewport={{ once: true }}
                             transition={{ duration: 0.7 }}
-                            className="max-w-[480px] font-serif text-[clamp(38px,4vw,58px)] leading-[1.08] tracking-tight text-[#193D30]"
+                            className="max-w-[480px] font-semibold text-[clamp(38px,4vw,58px)] leading-[1.08] tracking-tight text-[#193D30]"
                         >
                             Quality in every step, from farm to table.
                         </motion.h2>
@@ -196,7 +196,7 @@ export default function HowWeWork() {
 
                                     </div>
 
-                                    <h3 className="max-w-[390px] font-serif text-2xl leading-tight sm:text-3xl">
+                                    <h3 className="max-w-[390px]  text-2xl leading-tight sm:text-3xl">
                                         {current.shortDescription}
                                     </h3>
 
@@ -208,7 +208,7 @@ export default function HowWeWork() {
 
 
                                 {/* STEP NUMBER */}
-                                <span className="absolute right-5 top-5 font-serif text-3xl text-white/80">
+                                <span className="absolute right-5 top-5  text-3xl text-white/80">
                                     {current.id}
                                 </span>
 

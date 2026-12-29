@@ -66,7 +66,7 @@ export default function AdminLogin() {
                 <div className="rounded-2xl border border-white/10 bg-[#FAF9F5] p-7 shadow-2xl sm:p-10">
 
                     <div className="mb-8">
-                        <h2 className="font-serif text-3xl text-[#193D30]">
+                        <h2 className=" text-3xl text-[#193D30]">
                             Welcome Back
                         </h2>
 

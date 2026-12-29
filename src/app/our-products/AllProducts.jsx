@@ -18,7 +18,7 @@ const formatPrice = (price) =>
         maximumFractionDigits: 0,
     }).format(Number(price) || 0);
 
-const serif = "font-serif";
+const serif = "";
 
 export default function AllProducts({
     initialCategory = "All Products",
@@ -123,7 +123,7 @@ export default function AllProducts({
                         <div className="rounded-sm border border-[#E8E2D5] bg-white p-6">
 
                             <div className="mb-6 flex items-center justify-between">
-                                <h2 className="font-serif text-xl font-semibold text-[#193D30]">
+                                <h2 className=" text-xl font-semibold text-[#193D30]">
                                     Categories
                                 </h2>
 
@@ -173,7 +173,7 @@ export default function AllProducts({
                                     Our Collection
                                 </p>
 
-                                <p className="font-serif text-lg leading-snug text-[#193D30]">
+                                <p className=" text-lg leading-snug text-[#193D30]">
                                     Naturally Sweet. Exceptionally Premium.
                                 </p>
                             </div>
@@ -188,7 +188,7 @@ export default function AllProducts({
                         <div className="mb-5 flex flex-col gap-4 border-b border-[#E8E2D5] pb-4 sm:flex-row sm:items-center sm:justify-between">
 
                             <div>
-                                <h2 className="font-serif text-2xl font-semibold text-[#193D30]">
+                                <h2 className=" text-2xl font-semibold text-[#193D30]">
                                     {activeCategory}
                                 </h2>
 
@@ -299,7 +299,7 @@ export default function AllProducts({
                                             </p>
 
                                             <Link href={`/${product.slug}`}>
-                                                <h3 className="font-serif text-base font-semibold text-[#193D30] transition-colors hover:text-[#A4863B] sm:text-lg">
+                                                <h3 className=" text-base font-semibold text-[#193D30] transition-colors hover:text-[#A4863B] sm:text-lg">
                                                     {product.name}
                                                 </h3>
                                             </Link>
@@ -347,7 +347,7 @@ export default function AllProducts({
                                     className="mb-4 text-[#A4863B]"
                                 />
 
-                                <h3 className="font-serif text-xl font-semibold text-[#193D30]">
+                                <h3 className=" text-xl font-semibold text-[#193D30]">
                                     No Products Found
                                 </h3>
 

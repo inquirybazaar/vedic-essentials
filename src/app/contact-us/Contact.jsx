@@ -41,7 +41,7 @@ const socialLinks = [
     },
 ];
 
-const serif = "font-serif";
+const serif = "";
 export default function Contact() {
 
 
@@ -92,7 +92,7 @@ export default function Contact() {
                             Send Us A Message
                         </span>
 
-                        <h2 className="mt-3 font-serif text-3xl font-bold text-[#193D30] sm:text-4xl">
+                        <h2 className="mt-3  text-3xl font-bold text-[#193D30] sm:text-4xl">
                             Let's Start A Conversation.
                         </h2>
 
@@ -110,7 +110,7 @@ export default function Contact() {
                             Get In Touch
                         </span>
 
-                        <h2 className="mt-1 font-serif text-3xl font-bold leading-tight text-[#193D30] sm:text-4xl">
+                        <h2 className="mt-1  text-3xl font-bold leading-tight text-[#193D30] sm:text-4xl">
                             We're Here To
                             <br />
                             Help You.
@@ -171,7 +171,7 @@ export default function Contact() {
                                     <MapPin size={19} />
                                 </div>
 
-                                <h3 className="mt-4 font-serif text-lg font-bold text-[#193D30]">
+                                <h3 className="mt-4  text-lg font-bold text-[#193D30]">
                                     Office Address
                                 </h3>
 
@@ -197,7 +197,7 @@ export default function Contact() {
                                     <MapPin size={19} />
                                 </div>
 
-                                <h3 className="mt-4 font-serif text-lg font-bold text-[#193D30]">
+                                <h3 className="mt-4  text-lg font-bold text-[#193D30]">
                                     Manufacturing Address
                                 </h3>
 
@@ -260,7 +260,7 @@ export default function Contact() {
                             Find Our Location
                         </span>
 
-                        <h2 className="mt-1 font-serif text-3xl font-bold text-[#193D30] sm:text-4xl">
+                        <h2 className="mt-1  text-3xl font-bold text-[#193D30] sm:text-4xl">
                             Visit Vedic Essentials
                         </h2>
                     </div>

@@ -41,7 +41,7 @@ export default function VideoReels() {
                     <span className="h-px w-8 bg-[#A4863B]" />
                 </div>
 
-                <h2 className="font-serif text-3xl leading-tight text-[#193D30] sm:text-4xl md:text-5xl">
+                <h2 className="font-semibold text-3xl leading-tight text-[#193D30] sm:text-4xl md:text-5xl">
                     A Glimpse Into Our World
                 </h2>
             </div>
@@ -155,7 +155,7 @@ export default function VideoReels() {
                 </button>
 
                 <div className="flex items-center gap-2">
-                    <span className="font-serif text-lg text-[#193D30]">
+                    <span className=" text-lg text-[#193D30]">
                         {String(activeIndex + 1).padStart(2, "0")}
                     </span>
 

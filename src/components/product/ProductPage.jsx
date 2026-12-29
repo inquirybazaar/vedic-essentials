@@ -23,7 +23,7 @@ const PHONE = "918750501570";
 const money = (n) => `₹${Number(n).toLocaleString("en-IN")}`;
 const href = (p) => `/${p.slug}`; // match your route
 const wrap = "relative mx-auto max-w-6xl px-5 md:px-8";
-const title = `${serif.className} font-bold leading-12`;
+const title = `font-bold leading-12`;
 const small = "text-xs leading-relaxed text-[#77776B]";
 const pill = "inline-flex items-center justify-center gap-4 rounded-full bg-[#D9BC72] px-5 py-2.5 text-sm font-semibold text-[#102D23] transition hover:-translate-y-0.5 focus-visible:outline focus-visible:outline-2 focus-visible:outline-[#102D23]";
 
@@ -162,7 +162,7 @@ function ProductBenefits() {
                         Beyond Everyday Goodness
                     </span>
 
-                    <h2 className={`${serif.className} font-bold mt-1 text-4xl text-[#193D30] sm:text-5xl`}>
+                    <h2 className={`font-bold mt-1 text-4xl text-[#193D30] sm:text-5xl`}>
                         Goodness For Every
                         <span className="block text-[#A4863B]">
                             Stage Of Life
@@ -203,7 +203,7 @@ function ProductBenefits() {
                                         {benefit.subtitle}
                                     </span>
 
-                                    <h3 className={`${serif} font-semibold text-2xl text-[#193D30]`}>
+                                    <h3 className={`font-semibold text-2xl text-[#193D30]`}>
                                         {benefit.title}
                                     </h3>
 
@@ -357,7 +357,7 @@ function Detail({ product, products }) {
                     <div className="flex items-center gap-5">
                         {photo("h-32 w-32 shrink-0", "112px")}
                         <div>
-                            <h2 className={`${serif.className} font-bold text-3xl`}>Order Directly</h2>
+                            <h2 className={`font-bold text-3xl`}>Order Directly</h2>
                             <p className={`${small} mt-1`}>Message or call us with your chosen pack and quantity.</p>
                             <div className="mt-4 flex flex-wrap gap-2">
                                 <a href={`https://wa.me/${PHONE}?text=${encodeURIComponent(message)}`} target="_blank" rel="noopener noreferrer" className={pill}><MessageCircle size={18} />WhatsApp</a>
@@ -378,7 +378,7 @@ function Detail({ product, products }) {
                             Golden Tree Selection
                         </span>
 
-                        <h2 className={`${serif.className} font-bold text-3xl`}>
+                        <h2 className={`font-bold text-3xl`}>
                             Natural Goodness
                         </h2>
 
@@ -395,7 +395,7 @@ function Detail({ product, products }) {
                             Our Promise
                         </span>
 
-                        <h2 className={`${serif.className} font-bold text-3xl`}>
+                        <h2 className={`font-bold text-3xl`}>
                             Quality In Every Detail
                         </h2>
 
@@ -461,7 +461,7 @@ function Detail({ product, products }) {
                                     Golden Tree Premium
                                 </span>
 
-                                <h2 className={`${serif.className} font-bold text-3xl sm:text-4xl`}>
+                                <h2 className={`font-bold text-2xl sm:text-3xl`}>
                                     A Taste Of Natural Goodness
                                 </h2>
 
@@ -546,7 +546,7 @@ function Detail({ product, products }) {
                                                 </span>
 
                                                 <div>
-                                                    <h3 className={`${serif.className} font-bold text-xl`}>
+                                                    <h3 className={`font-bold text-base`}>
                                                         {feature}
                                                     </h3>
 
@@ -578,7 +578,7 @@ function Detail({ product, products }) {
                                 You May Also Like
                             </span>
 
-                            <h2 className={`${serif.className} font-bold text-3xl`}>
+                            <h2 className={`font-bold text-3xl`}>
                                 Related Products
                             </h2>
                         </div>
@@ -617,7 +617,7 @@ function Detail({ product, products }) {
                                                 {p.category}
                                             </p>
 
-                                            <h3 className={`${serif.className} font-bold tracking-tight text-2xl`}>
+                                            <h3 className={`font-bold tracking-tight text-2xl`}>
                                                 {p.name}
                                             </h3>
 

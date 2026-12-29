@@ -33,7 +33,7 @@ import { Autoplay, Pagination } from "swiper/modules";
 import "swiper/css";
 import "swiper/css/pagination";
 import AvailableOn from "@/components/home/AvailableOn";
-const serif = "font-serif";
+const serif = "";
 
 export default function AboutPage() {
     return (
@@ -89,7 +89,7 @@ export default function AboutPage() {
                             Natural Goodness.
                         </h2>
 
-                        <p className="mt-4 max-w-sm text-xs leading-5 text-[#77776B]">
+                        <p className="mt-4 max-w-sm text-sm leading-5 text-[#77776B]">
                             Golden Tree Premium brings you a thoughtfully selected
                             collection of premium dates, celebrating natural taste,
                             quality and the goodness of every variety.
@@ -216,7 +216,7 @@ export default function AboutPage() {
                             Perfected by Us.
                         </h2>
 
-                        <p className="mt-4 text-xs leading-5 text-[#77776B]">
+                        <p className="mt-4 text-sm leading-5 text-[#77776B]">
                             We believe premium dates deserve thoughtful selection,
                             careful presentation and an experience that reflects
                             their natural goodness.

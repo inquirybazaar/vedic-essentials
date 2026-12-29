@@ -78,7 +78,7 @@ export default function AboutSection() {
                             duration: 0.9,
                             ease: [0.22, 1, 0.36, 1],
                         }}
-                        className="max-w-[800px] font-serif text-[clamp(42px,5.5vw,78px)] leading-[1] tracking-[-1px] text-[#193D30]"
+                        className="max-w-[800px]  text-[clamp(42px,5.5vw,78px)] leading-[1] tracking-[-1px] text-[#193D30]"
                     >
                         From nature's
                         <br />
@@ -131,7 +131,7 @@ export default function AboutSection() {
                                     ref={(el) =>
                                         (counterRefs.current[index] = el)
                                     }
-                                    className="font-serif text-3xl text-[#A4863B] sm:text-4xl lg:text-5xl"
+                                    className=" text-3xl text-[#A4863B] sm:text-4xl lg:text-5xl"
                                 >
                                     0{stat.suffix}
                                 </div>
@@ -181,7 +181,7 @@ export default function AboutSection() {
                             Vedic Essentails
                         </span>
 
-                        <span className="mt-1 block font-serif text-xl">
+                        <span className="mt-1 block  text-xl">
                             Premium Quality
                         </span>
                     </div>

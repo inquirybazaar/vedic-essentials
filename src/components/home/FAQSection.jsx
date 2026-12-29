@@ -72,7 +72,7 @@ export default function FAQSection() {
                                 </span>
                             </div>
 
-                            <h2 className="max-w-[430px] font-serif text-4xl leading-[1.15] text-[#193D30] sm:text-5xl lg:text-[58px]">
+                            <h2 className="max-w-[430px] font-semibold text-4xl leading-[1.15] text-[#193D30] sm:text-5xl lg:text-[58px]">
                                 Everything you need to know.
                             </h2>
 
@@ -88,7 +88,7 @@ export default function FAQSection() {
                                     STILL HAVE QUESTIONS?
                                 </span>
 
-                                <h3 className="mt-3 font-serif text-2xl text-[#193D30]">
+                                <h3 className="mt-3  text-2xl text-[#193D30]">
                                     We're here to help.
                                 </h3>
 

@@ -98,11 +98,11 @@ export default function WhoWeServe() {
                             whileInView={{ opacity: 1, y: 0 }}
                             viewport={{ once: true }}
                             transition={{ duration: 0.7 }}
-                            className="font-serif text-4xl leading-[1.08] tracking-tight text-[#193D30] sm:text-5xl lg:text-[62px]"
+                            className="font-semibold text-4xl leading-[1.08] tracking-tight text-[#193D30] sm:text-5xl lg:text-[62px]"
                         >
                             Growing together
                             <br />
-                            <span className="italic">through quality.</span>
+                            <span className="">through quality.</span>
                         </motion.h2>
 
                     </div>
@@ -243,7 +243,7 @@ export default function WhoWeServe() {
                                             {item.number} / 06
                                         </span>
 
-                                        <h3 className="font-serif text-[25px] leading-[1.15] sm:text-[29px]">
+                                        <h3 className=" text-[25px] leading-[1.15] sm:text-[29px]">
                                             {item.title}
                                         </h3>
 

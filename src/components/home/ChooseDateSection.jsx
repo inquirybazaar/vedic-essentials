@@ -244,6 +244,7 @@ export default function ChooseDateSection() {
                                         src={selected.image}
                                         alt={selected.name}
                                         fill
+                                        unoptimized
                                         priority
                                         sizes="(max-width: 768px) 100vw, 50vw"
                                         className="object-contain drop-shadow-[0_30px_30px_rgba(0,0,0,0.3)]"
@@ -310,6 +311,7 @@ export default function ChooseDateSection() {
                                         src={item.image}
                                         alt={item.name}
                                         fill
+                                        unoptimized
                                         sizes="140px"
                                         className="object-contain drop-shadow-md transition duration-300 group-hover:drop-shadow-xl"
                                     />

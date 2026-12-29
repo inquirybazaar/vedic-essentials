@@ -164,6 +164,7 @@ export default function DateJourneySection() {
                         src="/3.webp"
                         alt="Date palm trees growing dates on the farm"
                         fill
+                        unoptimized
                         sizes="(max-width: 768px) 100vw, 26vw"
                         className="object-cover transition-transform duration-[1800ms] hover:scale-105"
                     />
@@ -217,6 +218,7 @@ export default function DateJourneySection() {
                         src="/about-us.webp"
                         alt="Premium dates served in a decorative golden bowl"
                         fill
+                        unoptimized
                         sizes="(max-width: 768px) 100vw, 26vw"
                         className="object-cover transition-transform duration-[1800ms] hover:scale-105"
                     />
